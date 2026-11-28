@@ -1,10 +1,22 @@
 ---
 title: "To Emmanuel, After Months of Silence"
-description: "An open letter to my cousin about an accident, months of silence, and the importance of communicating with the people we love."
+description: "An open letter to my cousin about my accident and the months we spent without talking."
 title-block-style: none
+date: 2025-06-01
+categories: ["Family", "Relationships"]
+image: "../assets/story-covers/pen-and-note.jpg"
+image-alt: "A pen beside a handwritten note."
+cover-credit: "Photo by Aivox SK · CC0 1.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/pen-and-note.jpg" alt="A pen beside a handwritten note." loading="eager" class="figure-img">
+<figcaption>
+Illustrative writing materials; not the author’s letter. Photo <a href="https://commons.wikimedia.org/wiki/File:A_pen_and_note.jpg">A pen and note</a> by Aivox SK, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.
+</figcaption>
+</figure>
 
 # To Emmanuel, After Months of Silence
 

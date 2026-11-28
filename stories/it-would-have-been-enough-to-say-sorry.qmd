@@ -1,10 +1,22 @@
 ---
 title: "It Would Have Been Enough to Say Sorry"
-description: "A personal reflection on accountability, sincere apologies, and the importance of acknowledging hurt in friendships."
+description: "A disagreement with a friend became a conversation about whether I had any reason to feel hurt."
 title-block-style: none
+date: 2025-03-01
+categories: ["Friendship", "Relationships"]
+image: "../assets/story-covers/writing-notebook.jpg"
+image-alt: "A hand writing in a notebook."
+cover-credit: "Photo by Rawpixel · CC0 1.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/writing-notebook.jpg" alt="A hand writing in a notebook." loading="eager" class="figure-img">
+<figcaption>
+Illustrative writing scene; not the author’s correspondence. Photo <a href="https://commons.wikimedia.org/wiki/File:Escribe.jpg">Escribe</a> by Rawpixel, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.
+</figcaption>
+</figure>
 
 # It Would Have Been Enough to Say Sorry
 

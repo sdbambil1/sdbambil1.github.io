@@ -1,0 +1,19 @@
+---
+title: "Stories"
+description: "Personal essays, open letters, and reflections by Silas Bambil on Ghana, family, friendship, faith, education, and change."
+listing:
+  contents: stories/*.qmd
+  sort: "date desc"
+  type: grid
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  image-lazy-loading: true
+  fields: [image, title, description, cover-credit]
+  page-size: 100
+  feed: true
+---
+
+These essays, open letters, and reflections preserve the voice and meaning of writing produced over several years. They move between Ghana and life abroad, and between public questions and intimate ones: education, opportunity, faith, friendship, family, and what it means to keep becoming.
+
+[Subscribe to the stories RSS feed](stories.xml)

@@ -1,10 +1,22 @@
 ---
 title: "A Life Worth Sharing"
-description: "Reflections on love, companionship, marriage, and the pleasure of sharing an ordinary life with another person."
+description: "Thinking about marriage changed how I imagine the future and the ordinary life I might share with someone."
 title-block-style: none
+date: 2024-11-01
+categories: ["Relationships", "Reflection"]
+image: "../assets/story-covers/couple-wedding.jpg"
+image-alt: "A Ghanaian bride and groom at their wedding."
+cover-credit: "Photo by YElaw · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/couple-wedding.jpg" alt="A Ghanaian bride and groom at their wedding." loading="eager" class="figure-img">
+<figcaption>
+Illustrative wedding photograph; it does not depict the author or a personal event. Photo <a href="https://commons.wikimedia.org/wiki/File:A_couple_on_their_wedding_day.jpg">A couple on their wedding day</a> by YElaw, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # A Life Worth Sharing
 

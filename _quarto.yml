@@ -2,40 +2,26 @@
   "project": {
     "type": "website",
     "output-dir": "_site",
-    "resources": [
-      "assets/favicon.svg",
-      "files/Silas_Bambil_PhD_CV.pdf",
-      "files/Silas_Bambil_Professional_CV.pdf"
-    ],
-    "render": [
-      "index.qmd",
-      "research.qmd",
-      "software.qmd",
-      "academic.qmd",
-      "professional-cv.qmd",
-      "conferences.qmd",
-      "cv.qmd",
-      "projects.qmd",
-      "contact.qmd",
-      "stories/lessons-and-lashes.qmd"
-    ]
+    "resources": ["assets/favicon.svg", "site.js", "files/Silas_Bambil_PhD_CV.pdf", "files/Silas_Bambil_Professional_CV.pdf"],
+    "render": ["404.qmd", "academic.qmd", "conferences.qmd", "contact.qmd", "cv.qmd", "index.qmd", "professional-cv.qmd", "projects.qmd", "research.qmd", "software.qmd", "stories.qmd", "stories/*.qmd"]
   },
   "website": {
     "title": "Silas Bambil",
-    "description": "Applied statistics, credit-risk model updating, tail-risk measurement, and statistical computing.",
+    "description": "Silas Bambil is an emerging researcher in statistics, quantitative finance, and risk management.",
     "favicon": "assets/favicon.svg",
     "navbar": false,
-    "page-footer": {
-      "left": "Silas Bambil"
-    },
+    "page-footer": {"left": "Silas Bambil"},
     "search": false,
     "site-url": "https://sdbambil1.github.io",
-    "open-graph": false
+    "open-graph": true
   },
   "format": {
     "html": {
       "theme": "cosmo",
-      "css": "academic-redesign.css",
+      "css": ["academic-redesign.css"],
+      "include-before-body": "site-header.html",
+      "include-after-body": ["site-footer.html", "site-script.html"],
+      "include-in-header": "site-head.html",
       "toc": false,
       "lang": "en",
       "link-external-newwindow": true,

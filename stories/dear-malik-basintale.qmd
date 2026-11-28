@@ -1,10 +1,22 @@
 ---
 title: "Dear Malik Basintale, What About Those Who Cannot Get Your Attention?"
-description: "An open letter on institutional accessibility, transparent procedures, and the evaluation of youth employment initiatives in Ghana."
+description: "An open letter asks how youth employment programs can remain accessible without relying on personal attention."
 title-block-style: none
+date: 2025-05-01
+categories: ["Ghana", "Public life"]
+image: "../assets/story-covers/accra-market-street.jpg"
+image-alt: "Street vendors and traffic on Oxford Street in Accra."
+cover-credit: "Photo by Newfoundlandguy · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/accra-market-street.jpg" alt="Street vendors and traffic on Oxford Street in Accra." loading="eager" class="figure-img">
+<figcaption>
+Oxford Street, Accra; an illustrative street scene, not a record of the events discussed. Photo <a href="https://commons.wikimedia.org/wiki/File:Street_in_Accra.jpg">Street in Accra</a> by Newfoundlandguy, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # Dear Malik Basintale, What About Those Who Cannot Get Your Attention?
 

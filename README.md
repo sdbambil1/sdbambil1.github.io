@@ -1,23 +1,13 @@
-# Silas Bambil — academic portfolio
+# Silas Bambil — academic website
 
-Quarto source for the portfolio intended for https://sdbambil1.github.io/.
+This repository contains the canonical Quarto project for <https://sdbambil1.github.io/>. Research manuscripts, software and personal writing are described according to their verified status.
 
-## Content
+## Build and publish
 
-Home, Research, Projects & Software, Curriculum Vitae, and Contact. Includes the supplied portrait, Georgia Statistics Day conference photograph, and original CV PDF. Manuscripts, software in development, and planned projects are labeled by status.
+Render with Quarto to `_site/`, then run `python3 scripts/harden_site.py` and `python3 scripts/validate_site.py`. The Pages workflow publishes the reviewed static files in `public/` and retains the repository's pinned GitHub Actions and restricted Pages permissions. After a successful local build and validation, synchronize `_site/` to `public/` before committing. Do not place research data, credentials, or local configuration in either directory.
 
-## Publishing
-
-The GitHub Actions workflow renders the Quarto website and deploys only `_site/` after a push to `main`. The source repository must be named `sdbambil1.github.io`. Enable Pages in repository Settings → Pages and select **GitHub Actions** as the publishing source. Enforce HTTPS when GitHub makes the setting available. Official build and deployment actions are pinned to immutable commit revisions, and the deploy job uses GitHub's temporary token with only Pages and OIDC permissions.
+The website uses static hosting and has no public data-entry endpoint, visitor tracking, or external script CDN. GitHub Pages supplies HTTPS; site metadata cannot provide response headers such as `frame-ancestors` or a custom HSTS policy.
 
 ## Editing
 
-Edit the `.qmd` files and `styles-academic-v2.css`, then commit to `main`. Photos are in `assets/` and the original CV is in `files/`. No local server is needed to visit the published site. For local editing, open `Silas-Bambil.Rproj` and use RStudio's Render button or `source("preview.R")`.
-
-## Security and hosting differences
-
-A Python post-render step preserves hash-based script restrictions, a no-referrer policy, and safe new-tab link attributes. It requires only Python's standard library. Pages hosts static files; the custom response handler and its HTTP security headers from the earlier host do not run here. In particular, page metadata cannot enforce frame-ancestors, X-Frame-Options, Permissions-Policy, or custom HSTS. HTTPS is managed by GitHub Pages. There are no public data-entry endpoints or external script CDNs in this site.
-
-## Build locally
-
-Install Quarto 1.8.27 or later and Python 3, then run `quarto render`. Rendered output is ignored by Git and generated again in Actions.
+Edit the Quarto `.qmd` sources, shared includes, and `academic-redesign.css`. Story entries and their cover attribution records are in `stories/` and `assets/story-covers/`. CV PDFs are protected source files and should remain byte-identical. `preview.R` starts a local preview when needed.

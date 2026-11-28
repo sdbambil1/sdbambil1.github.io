@@ -1,10 +1,22 @@
 ---
 title: "The Years We Never Got Back"
-description: "A personal reflection on graduate-school experiences, professional opportunities, and the years spent seeking economic independence."
+description: "A discussion about unequal opportunity took me back to years spent trying to become economically independent."
 title-block-style: none
+date: 2024-12-01
+categories: ["Ghana", "Work"]
+image: "../assets/story-covers/ghana-chalkboard.jpg"
+image-alt: "A chalkboard at a school in northern Ghana."
+cover-credit: "Photo by Knowledge and philosophy · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-chalkboard.jpg" alt="A chalkboard at a school in northern Ghana." loading="eager" class="figure-img">
+<figcaption>
+A school chalkboard in northern Ghana; illustrative, not a classroom or event discussed in this essay. Photo <a href="https://commons.wikimedia.org/wiki/File:Chalk_board.jpg">Chalk board</a> by Knowledge and philosophy, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # The Years We Never Got Back
 

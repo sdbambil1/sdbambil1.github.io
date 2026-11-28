@@ -1,45 +1,589 @@
-<!doctype html>
-<html lang="en">
-<head>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<!-- portfolio-security:start -->
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;self&#x27; &#x27;sha256-7jLJlDDeTW55pb5JIcLCJ8S4wd4Oke33bzWIInkC/1A=&#x27; &#x27;sha256-MYQZnWSL21wZ4acEYI5xjzrmObzBD6dRezvY6P9SrSs=&#x27; &#x27;sha256-R7YtgNOg2lwmpbOwrQn8DeEIUyfSlzytTtJt/Abaq0o=&#x27; &#x27;sha256-hiFDoOr9isuayN9c3EMLNbnEklmt7YGG7YMxDpPMgUM=&#x27;; script-src-attr &#x27;unsafe-hashes&#x27; ; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;; object-src &#x27;none&#x27;">
+<meta name="referrer" content="no-referrer">
+<!-- portfolio-security:end -->
+
+
+
+
+
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Reflections on intellectual humility, listening, and extending grace to people whose experiences and circumstances differ from our own.">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2025-12-01">
+<meta name="description" content="Being right about a problem did not teach me how to understand people whose experiences differ from mine.">
+
 <title>Beyond Being Right – Silas Bambil</title>
-<link rel="canonical" href="https://sdbambil1.github.io/stories/beyond-being-right.html">
-<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac3355aaaeedd63a6a20765a0ea09547.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta property="og:site_name" content="Silas Bambil">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="6XrEP0ZZI6fcSM1jNiHozH8qzM0hfNafOX5ED7T8OHE">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Silas Bambil","url":"https://sdbambil1.github.io/","email":"mailto:sdbambil98@gmail.com","affiliation":{"@type":"CollegeOrUniversity","name":"Georgia State University"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Georgia State University"},{"@type":"CollegeOrUniversity","name":"Kwame Nkrumah University of Science and Technology"}],"knowsAbout":["Statistical methodology","Predictive model updating","Distribution shift","Credit risk","Extreme-value theory","Insurance loss modeling","Statistical computing"],"sameAs":["https://orcid.org/0009-0002-5110-8102","https://github.com/sdbambil1"]}</script>
+
+
 <link rel="stylesheet" href="../academic-redesign.css">
-<script>
-(function(){let mode;try{mode=localStorage.getItem("academic-website-theme");}catch(e){}if(mode!=="light"&&mode!=="dark")mode=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.academicTheme=mode;document.documentElement.style.colorScheme=mode;document.documentElement.setAttribute("data-bs-theme",mode);})();
-</script>
+<meta property="og:title" content="Beyond Being Right – Silas Bambil">
+<meta property="og:description" content="Being right about a problem did not teach me how to understand people whose experiences differ from mine.">
+<meta property="og:image" content="https://sdbambil1.github.io/assets/story-covers/community-meeting.jpg">
+<meta property="og:site_name" content="Silas Bambil">
+<meta property="og:image:alt" content="People taking part in a community meeting in northern Ghana.">
+<link rel="canonical" href="https://sdbambil1.github.io/stories/beyond-being-right.html">
 </head>
-<body>
-<main id="quarto-document-content" class="content">
-<nav aria-label="Stories navigation"><p><a href="../index.html#stories">← All stories</a></p></nav>
-<article>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Beyond Being Right</h1></header>
+<a class="skip-to-content" href="#quarto-document-content">Skip to main content</a>
+<!-- ACADEMIC-IDENTITY-BEGIN -->
+<section class="academic-identity" aria-label="Academic identity"><div class="identity-text"><div class="identity-name">Silas Bambil</div><div class="identity-affiliation">Graduate Student in Mathematics (Statistics)</div><div class="identity-institution">Georgia State University</div><div class="identity-links academic-contact-row" aria-label="Contact information and academic profiles"><a class="academic-contact-icon" href="https://github.com/sdbambil1" aria-label="GitHub" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.5-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.94-2.63c3.14-.35 6.44-1.54 6.44-7A5.4 5.4 0 0 019 4.77 5 5 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5 5 0 0 0 4 4.77 5.4 5.4 0 0 0 2.5 8.5c0 5.42 3.3 6.61 6.44 7A3.4 3.4 0 0 08 18.1V22"></path></svg></a><a class="academic-contact-icon" href="tel:+14044687274" aria-label="Telephone" title="Telephone"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.6 2.1l-1.3 1.3a16 16 0 0 0 4.2 4.2l1.3-1.3a2 2 0 0 1 2.1-.6l3 .6a2 2 0 0 1 1.7 2z"></path></svg></a><a class="academic-contact-icon" href="https://www.google.com/maps/search/?api=1&amp;query=Georgia%20State%20University%2C%20Atlanta%2C%20Georgia" aria-label="Georgia State University, Atlanta" title="Georgia State University, Atlanta"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></a><a class="academic-contact-icon" href="https://orcid.org/0009-0002-5110-8102" aria-label="ORCID" title="ORCID"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><circle cx="7.5" cy="7" r=".7" fill="currentColor"></circle><path d="M7.5 10v7M11 7h3a5 5 0 0 1 0 10h-3z"></path></svg></a><a class="academic-contact-icon" href="cv.html" aria-label="Curriculum Vitae" title="Curriculum Vitae"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h8"></path></svg></a><a class="academic-contact-icon" href="mailto:sdbambil98@gmail.com" aria-label="Email correspondence: sdbambil98@gmail.com" title="sdbambil98@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></a></div></div></section>
+<!-- ACADEMIC-IDENTITY-END -->
+
+<nav class="academic-tabs" aria-label="Main navigation"><div class="academic-tab-links"><a class="academic-tab" data-tab="home" href="index.html#home" id="tab-home">Home</a>
+<a class="academic-tab" data-tab="research" href="index.html#research" id="tab-research">Research</a>
+<a class="academic-tab" data-tab="software" href="index.html#software" id="tab-software">Software</a>
+<a class="academic-tab" data-tab="academic" href="index.html#academic" id="tab-academic">Academic</a>
+<a class="academic-tab" data-tab="professional" href="index.html#professional" id="tab-professional">Professional</a>
+<a class="academic-tab" data-tab="conferences" href="index.html#conferences" id="tab-conferences">Conferences</a>
+<a class="academic-tab" data-tab="stories" href="index.html#stories" id="tab-stories">Stories</a>
+<a class="academic-tab" data-tab="cv" href="index.html#cv" id="tab-cv">CV</a></div></nav>
+
+<header id="title-block-header">
+
+
+<p class="date">2025-12-01</p>
+</header>
+
+
+<p><a href="../stories.html">← All stories</a></p>
+<figure class="story-cover figure">
+<img src="../assets/story-covers/community-meeting.jpg" alt="People taking part in a community meeting in northern Ghana." loading="eager" class="figure-img">
+<figcaption>
+A community meeting in northern Ghana; illustrative and unrelated to the people or events in this essay. Photo <a href="https://commons.wikimedia.org/wiki/File:A_village_community_development_meeting_in_northern_Ghana.jpg">A village community development meeting in northern Ghana</a> by Qulat96, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
+<section id="beyond-being-right" class="level1">
 <h1>Beyond Being Right</h1>
-<p class="meta">Silas Bambil · December 2025</p>
+<p><span class="meta">Silas Bambil · December 2025</span></p>
 <p>I have always enjoyed the satisfaction of arriving at the correct answer to a difficult mathematical problem. I have been academically bright for as long as I can remember, learnt quickly, and generally performed well in school. Being intelligent was something I valued about myself, and it gradually became an important part of my identity. What I did not realise for a long time was how little my ability to understand complicated academic concepts told me about my ability to understand other people. In mathematics, I knew when I had insufficient information to solve a problem. I was not always so careful when forming opinions about people.</p>
-<p>Being accustomed to understanding things quickly influenced the expectations I developed of others. When someone struggled to understand something I found relatively straightforward, I did not always appreciate why they needed more time. I sometimes mistook difficulty for insufficient effort, without considering that the ease with which I understood something might have made me less able to appreciate someone else's struggles with it. Looking back, I find it somewhat ironic that an ability I considered one of my greatest strengths occasionally prevented me from recognising the limitations of my own understanding.</p>
-<p>I was quick to judge, quick to dismiss, and often too slow to listen. These are not particularly flattering things to acknowledge about oneself, especially when one has spent much of one's life taking pride in being knowledgeable. Some of what I previously regarded as intellectual confidence was, in retrospect, impatience. The difficulty with becoming accustomed to being right is that we may gradually become less interested in discovering whether we are wrong. When being intelligent becomes an important part of one's identity, even an ordinary disagreement can begin to feel like something more personal than it ought to be.</p>
-<p>I remain fascinated by mathematics, statistics, and the many things that formal education enables us to understand. But reading another textbook will not necessarily help me understand why someone finds a particular situation frightening, why they respond differently to disappointment, or why something I consider insignificant matters deeply to them. Other people possess knowledge acquired through experiences I may never have. Some of that knowledge cannot be obtained by studying harder or becoming more accomplished academically. It requires a willingness to take an interest in lives that have developed quite differently from one's own.</p>
-<p>I have also learnt to distinguish more carefully between disagreeing with someone and forming an opinion about their intelligence. A person can express an incorrect opinion without being unintelligent, just as someone can arrive at a correct conclusion without having understood the subject particularly well. I still believe that arguments should be evaluated according to evidence and sound reasoning. However, there is little reason for a disagreement about an idea to become an assessment of someone's worth. Sometimes, understanding why a person holds a particular view proves more interesting than establishing why I disagree with it.</p>
+<p>Being accustomed to understanding things quickly influenced the expectations I developed of others. When someone struggled to understand something I found relatively straightforward, I did not always appreciate why they needed more time. I sometimes mistook difficulty for insufficient effort, without considering that the ease with which I understood something might have made me less able to appreciate someone else’s struggles with it. Looking back, I find it somewhat ironic that an ability I considered one of my greatest strengths occasionally prevented me from recognising the limitations of my own understanding.</p>
+<p>I was quick to judge, quick to dismiss, and often too slow to listen. These are not particularly flattering things to acknowledge about oneself, especially when one has spent much of one’s life taking pride in being knowledgeable. Some of what I previously regarded as intellectual confidence was, in retrospect, impatience. The difficulty with becoming accustomed to being right is that we may gradually become less interested in discovering whether we are wrong. When being intelligent becomes an important part of one’s identity, even an ordinary disagreement can begin to feel like something more personal than it ought to be.</p>
+<p>I remain fascinated by mathematics, statistics, and the many things that formal education enables us to understand. But reading another textbook will not necessarily help me understand why someone finds a particular situation frightening, why they respond differently to disappointment, or why something I consider insignificant matters deeply to them. Other people possess knowledge acquired through experiences I may never have. Some of that knowledge cannot be obtained by studying harder or becoming more accomplished academically. It requires a willingness to take an interest in lives that have developed quite differently from one’s own.</p>
+<p>I have also learnt to distinguish more carefully between disagreeing with someone and forming an opinion about their intelligence. A person can express an incorrect opinion without being unintelligent, just as someone can arrive at a correct conclusion without having understood the subject particularly well. I still believe that arguments should be evaluated according to evidence and sound reasoning. However, there is little reason for a disagreement about an idea to become an assessment of someone’s worth. Sometimes, understanding why a person holds a particular view proves more interesting than establishing why I disagree with it.</p>
 <p>Listening becomes a rather different activity when we are genuinely interested in discovering something. If I spend most of a conversation looking for weaknesses in what someone is saying, I may leave it knowing little more about the person than I did when it began. I have grown to appreciate conversations in which neither person changes their position, but both leave with a better understanding of each other. Not every worthwhile discussion needs to end with someone conceding a point. Sometimes, discovering why a reasonable person sees things differently is itself a worthwhile intellectual exercise.</p>
 <p>It would be rather convenient if the abilities I possessed were also the most important abilities a person could possess. An academically successful individual might place enormous value on formal education, while someone who communicates confidently might underestimate quieter people. We sometimes develop standards of competence that place us rather favourably among those we evaluate. Yet someone who struggles with mathematics may possess practical judgement, patience, or an understanding of human relationships that I have yet to develop. Recognising such qualities in other people does not require me to think any less of my own abilities.</p>
-<p>As I have grown older, I have become more aware of how much people's circumstances influence their lives. We often encounter someone at a particular point in their life and reach conclusions that extend well beyond what that encounter can reasonably support. We know what they do for a living, where they went to school, or what they have accomplished. We rarely know as much about the opportunities they had, the responsibilities they carried, or the difficulties they encountered. I find it curious that we can be so demanding about the quality of information we use in our academic work and so easily satisfied with the little we know about other people.</p>
+<p>As I have grown older, I have become more aware of how much people’s circumstances influence their lives. We often encounter someone at a particular point in their life and reach conclusions that extend well beyond what that encounter can reasonably support. We know what they do for a living, where they went to school, or what they have accomplished. We rarely know as much about the opportunities they had, the responsibilities they carried, or the difficulties they encountered. I find it curious that we can be so demanding about the quality of information we use in our academic work and so easily satisfied with the little we know about other people.</p>
 <p>I believe in hard work, discipline, and personal responsibility. Nevertheless, effort does not always manifest itself as success. One person may devote considerable energy to advancing their career, while another works equally hard simply to maintain a degree of financial stability. The former may have several accomplishments to point to at the end of the year; the latter may have little more to show than the fact that their circumstances did not deteriorate. It would be difficult to appreciate what that second person has accomplished without first understanding what it took for them to remain where they were.</p>
 <p>We are generally quite familiar with the sacrifices that went into our own achievements. We remember the difficult periods, the hours we spent working, and the things we had to do without. What we may remember less readily are the advantages that allowed those efforts to produce favourable outcomes. A good education, supportive relationships, reasonably good health, and access to opportunities can influence what becomes possible through hard work. Acknowledging these advantages does not make our achievements any less deserving of recognition. Success deserves celebration, but it provides a rather incomplete basis for judging the character of those who have been less fortunate.</p>
-<p>I have also become more cautious about interpreting people's behaviour when they appear to be struggling. Someone who seems distracted may have responsibilities that occupy much of their attention. A colleague whose performance has deteriorated may be dealing with something they would rather not discuss. Even among people we consider close friends, there may be difficulties of which we are entirely unaware. Certainly, not everyone is doing their best at every moment. But I am less inclined than I once was to assume that someone is making little effort simply because I cannot see much evidence of progress.</p>
-<p>People at the lowest points of their fortunes deserve the most grace, not judgement. Unfortunately, those are often the very points at which understanding becomes hardest to obtain. When someone is successful, their confidence may be regarded as an admirable quality, their mistakes overlooked, and their shortcomings interpreted generously. Should their fortunes decline, the same qualities may suddenly become less tolerable to the people around them. Whatever difficulties a person is already experiencing, having to establish that they remain worthy of other people's consideration should not become an additional burden.</p>
-<p>A person's dignity should not fluctuate with their fortunes. Losing one's job does not make one less deserving of respect than one was while employed. A student who consistently struggles deserves no less patience than the student whose academic performance inspires admiration. I am increasingly interested in how we treat people whose positions offer us little personal advantage. Respecting someone because of their accomplishments is relatively easy. What is more revealing is whether our regard for that person would remain if the accomplishments, the professional title, or the favourable financial circumstances were no longer there.</p>
+<p>I have also become more cautious about interpreting people’s behaviour when they appear to be struggling. Someone who seems distracted may have responsibilities that occupy much of their attention. A colleague whose performance has deteriorated may be dealing with something they would rather not discuss. Even among people we consider close friends, there may be difficulties of which we are entirely unaware. Certainly, not everyone is doing their best at every moment. But I am less inclined than I once was to assume that someone is making little effort simply because I cannot see much evidence of progress.</p>
+<p>People at the lowest points of their fortunes deserve the most grace, not judgement. Unfortunately, those are often the very points at which understanding becomes hardest to obtain. When someone is successful, their confidence may be regarded as an admirable quality, their mistakes overlooked, and their shortcomings interpreted generously. Should their fortunes decline, the same qualities may suddenly become less tolerable to the people around them. Whatever difficulties a person is already experiencing, having to establish that they remain worthy of other people’s consideration should not become an additional burden.</p>
+<p>A person’s dignity should not fluctuate with their fortunes. Losing one’s job does not make one less deserving of respect than one was while employed. A student who consistently struggles deserves no less patience than the student whose academic performance inspires admiration. I am increasingly interested in how we treat people whose positions offer us little personal advantage. Respecting someone because of their accomplishments is relatively easy. What is more revealing is whether our regard for that person would remain if the accomplishments, the professional title, or the favourable financial circumstances were no longer there.</p>
 <p>Our own circumstances also warrant a little humility. Someone who feels particularly competent in one environment may find themselves inexperienced in another. A person who enjoys financial security may never have encountered the conditions that make financial stability so difficult for someone else to attain. We cannot always distinguish between the things we are capable of overcoming and the things we have simply been fortunate enough not to face. I would rather be grateful for the circumstances that have favoured me than regard them as permanent evidence of my superiority over people whose lives have been different.</p>
 <p>To me, extending grace means allowing people a little room to be human without immediately forming lasting opinions about them. Someone may need more time to understand something, another opportunity to correct a mistake, or simply enough patience to explain themselves properly. There is a certain comfort in knowing that one can admit to struggling without immediately becoming the subject of ridicule or disappointment. I would like the people around me to experience that comfort. A person should be able to acknowledge a limitation without having to worry that it will become the defining feature of how others regard them.</p>
-<p>Extending grace does not, however, require abandoning accountability. Some arguments are incorrect, some decisions are irresponsible, and some behaviour is unacceptable. Understanding why someone behaved in a particular way does not necessarily justify their behaviour. Nevertheless, the manner in which we address people's shortcomings remains within our control. Someone can be corrected without being humiliated and held responsible without being made to feel worthless. I see little value in responding to a mistake in a way that makes the person who committed it increasingly reluctant to acknowledge another one.</p>
+<p>Extending grace does not, however, require abandoning accountability. Some arguments are incorrect, some decisions are irresponsible, and some behaviour is unacceptable. Understanding why someone behaved in a particular way does not necessarily justify their behaviour. Nevertheless, the manner in which we address people’s shortcomings remains within our control. Someone can be corrected without being humiliated and held responsible without being made to feel worthless. I see little value in responding to a mistake in a way that makes the person who committed it increasingly reluctant to acknowledge another one.</p>
 <p>The same principle applies to how I want to use my intelligence. If I understand something well, that knowledge should put me in a better position to help someone who does not. Making that person feel unintelligent contributes nothing to the quality of my explanation. They may eventually forget the details of what I explained but remember whether they felt comfortable asking me a question. I would like my knowledge to make it easier for other people to learn, rather than make them increasingly reluctant to reveal the things they do not know.</p>
 <p>I have also grown more comfortable with discovering that I am wrong. After all, if the purpose of acquiring knowledge is to improve my understanding, it would be rather strange to resent discovering an opportunity to do precisely that. There is no need to defend an opinion indefinitely simply because it was once mine. I still enjoy intellectual discussions and believe in defending conclusions supported by good evidence. But I would much rather leave a conversation having learnt something than leave it with the satisfaction of having defended a position I ought to have reconsidered.</p>
-<p>None of this means that I have become an exceptionally patient or understanding person. I still experience frustration, occasionally form premature impressions, and sometimes need to reconsider how I respond to others. Becoming aware of one's shortcomings does not automatically eliminate them. What I have gained is a greater willingness to question my immediate reactions, whether I am dealing with a friend's mistake, a colleague's difficulties, or someone whose choices I do not understand. Occasionally, the most reasonable thing I can do is acknowledge that I have not yet given the person sufficient consideration to justify the opinion I have formed.</p>
+<p>None of this means that I have become an exceptionally patient or understanding person. I still experience frustration, occasionally form premature impressions, and sometimes need to reconsider how I respond to others. Becoming aware of one’s shortcomings does not automatically eliminate them. What I have gained is a greater willingness to question my immediate reactions, whether I am dealing with a friend’s mistake, a colleague’s difficulties, or someone whose choices I do not understand. Occasionally, the most reasonable thing I can do is acknowledge that I have not yet given the person sufficient consideration to justify the opinion I have formed.</p>
 <p>I remain grateful for my intelligence and for the opportunities I have had to develop it. I still enjoy learning difficult things, challenging ideas, and discovering weaknesses in my own understanding. Growing older has given me a wider appreciation of what there is to understand, particularly about people whose lives differ from mine. I did not lose intelligence or conviction in the process. I gained perspective. For much of my life, I took pride in how quickly I could arrive at an answer. I have since learnt that, when it comes to understanding people, there are occasions when the more intelligent thing to do is to give myself a little longer before reaching one.</p>
-</article>
-</main>
-<footer class="nav-footer">Silas Bambil</footer>
-</body>
-</html>
+
+
+</section>
+
+</main> <!-- /main -->
+<footer class="site-footer">
+  <span>Silas Bambil</span>
+  <a href="mailto:sdbambil98@gmail.com">Academic correspondence</a>
+  <div class="academic-mode-controls footer-mode-controls" role="group" aria-label="Website appearance">
+    <button type="button" data-mode="light" aria-label="Light appearance" title="Light appearance" aria-pressed="false">
+      <svg viewbox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    </button>
+    <button type="button" data-mode="dark" aria-label="Dark appearance" title="Dark appearance" aria-pressed="false">
+      <svg viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path></svg>
+    </button>
+  </div>
+</footer>
+<script>
+(() => { const s = document.createElement("script"); s.src = location.pathname.includes("/stories/") ? "../site.js" : "site.js"; document.body.appendChild(s); })();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/sdbambil1\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Silas Bambil</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

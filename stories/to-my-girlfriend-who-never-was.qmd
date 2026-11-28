@@ -1,10 +1,22 @@
 ---
 title: "To My Girlfriend Who Never Was"
-description: "A birthday letter reflecting on friendship, affection, faith, and gratitude for someone whose presence makes life more beautiful."
+description: "A birthday letter to a close friend, written with affection, humour, faith, and gratitude."
 title-block-style: none
+date: 2023-08-01
+categories: ["Friendship", "Faith"]
+image: "../assets/story-covers/ghana-friends.jpg"
+image-alt: "Two friends spending time together in Ghana."
+cover-credit: "Photo by Brans Wyte GH · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-friends.jpg" alt="Two friends spending time together in Ghana." loading="eager" class="figure-img">
+<figcaption>
+Friends in Ghana; this illustrative photograph does not depict the author or the friend addressed. Photo <a href="https://commons.wikimedia.org/wiki/File:A_Group_of_friends.jpg">A Group of friends</a> by Brans Wyte GH, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # To My Girlfriend Who Never Was
 

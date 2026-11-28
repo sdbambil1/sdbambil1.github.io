@@ -1,10 +1,22 @@
 ---
 title: "Wear Your Jersey? Keep Your Jersey."
-description: "A personal reflection on political loyalty, accountability, and independent judgement in Ghana, through the lens of football fandom."
+description: "Football fandom becomes a way to ask why political allegiance should silence criticism."
 title-block-style: none
+date: 2024-12-01
+categories: ["Ghana", "Public life"]
+image: "../assets/story-covers/ghana-football-fans.jpg"
+image-alt: "Ghanaian football supporters watch a televised Black Stars match."
+cover-credit: "Photo by Ben Sutherland · CC BY 2.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-football-fans.jpg" alt="Ghanaian football supporters watch a televised Black Stars match." loading="eager" class="figure-img">
+<figcaption>
+Supporters watching Ghana play Uruguay in 2010; an illustrative football scene, not the author’s experience. Photo <a href="https://commons.wikimedia.org/wiki/File:Black_Stars_(Ghana_national_football_team)_fans_watching_televised_match.jpg">Black Stars fans watching a televised match</a> by Ben Sutherland, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.
+</figcaption>
+</figure>
 
 # Wear Your Jersey? Keep Your Jersey.
 

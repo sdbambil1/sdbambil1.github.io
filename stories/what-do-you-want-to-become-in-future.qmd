@@ -1,10 +1,22 @@
 ---
 title: "What Do You Want to Become in Future?"
-description: "A personal reflection on chance, changing ambitions, professional uncertainty, and the experiences that shape what we want to become."
+description: "An accident changed my plans and deepened my thinking about chance, ambition, and success."
 title-block-style: none
+date: 2026-11-01
+categories: ["Education", "Reflection"]
+image: "../assets/story-covers/classroom-ghana.jpg"
+image-alt: "Students in a classroom in Ghana."
+cover-credit: "Photo by Mmante · CC0 1.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/classroom-ghana.jpg" alt="Students in a classroom in Ghana." loading="eager" class="figure-img">
+<figcaption>
+A classroom in Ghana; illustrative, not the author’s classroom or a record of his schooling. Photo <a href="https://commons.wikimedia.org/wiki/File:Classroom_in_Ghana.JPG">Classroom in Ghana</a> by Mmante, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.
+</figcaption>
+</figure>
 
 # What Do You Want to Become in Future?
 

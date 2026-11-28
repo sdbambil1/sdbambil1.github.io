@@ -1,10 +1,22 @@
 ---
 title: "Lessons and Lashes: The Cane, Monsieur, and Owuo"
-description: "Memories of my school days in Ghana and reflections on the lasting impressions teachers leave on their students."
+description: "I remember school discipline alongside the teachers whose belief and instruction stayed with me."
 title-block-style: none
+date: 2026-06-01
+categories: ["Education", "Ghana"]
+image: "../assets/story-covers/ghana-teacher.jpg"
+image-alt: "A teacher speaking with students in a Ghanaian classroom."
+cover-credit: "Photo by Kwameghana (Bright Kwame Ayisi) · CC0 1.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-teacher.jpg" alt="A teacher speaking with students in a Ghanaian classroom." loading="eager" class="figure-img">
+<figcaption>
+A teacher with students in Ghana; illustrative, not the author’s school or teachers. Photo <a href="https://commons.wikimedia.org/wiki/File:The_art_of_teaching_01.jpg">The art of teaching 01</a> by Kwameghana (Bright Kwame Ayisi), via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.
+</figcaption>
+</figure>
 
 # Lessons and Lashes: The Cane, Monsieur, and Owuo
 

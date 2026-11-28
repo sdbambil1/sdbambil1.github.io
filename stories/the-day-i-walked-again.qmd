@@ -1,10 +1,22 @@
 ---
 title: "The Day I Walked Again"
-description: "Reflections on recovering from a serious injury, learning to walk again, and reconsidering ambition, family, and the value of everyday life."
+description: "After a serious injury, walking without crutches became an achievement I had never planned for."
 title-block-style: none
+date: 2021-08-01
+categories: ["Family", "Reflection"]
+image: "../assets/story-covers/ghana-forest-road.jpg"
+image-alt: "A road curving through a forested landscape in Ghana."
+cover-credit: "Photo by Brans Wyte GH · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-forest-road.jpg" alt="A road curving through a forested landscape in Ghana." loading="eager" class="figure-img">
+<figcaption>
+A forest road in Ghana, used here as an image of a path; it does not depict the author’s route or recovery. Photo <a href="https://commons.wikimedia.org/wiki/File:Forest_Road_in_Ghana.jpg">Forest Road in Ghana</a> by Brans Wyte GH, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # The Day I Walked Again
 

@@ -1,10 +1,22 @@
 ---
 title: "And Still, I Had to Smile"
-description: "A personal reflection on unemployment after graduation, quiet struggles with faith and self-doubt, and the reassurance of belonging to a family."
+description: "After graduation, unemployment and questions of faith made life difficult, while my family remained close to me."
 title-block-style: none
+date: 2025-06-01
+categories: ["Faith", "Work"]
+image: "../assets/story-covers/ghana-village-family.jpg"
+image-alt: "A family gathered beneath a tree in northern Ghana."
+cover-credit: "Photo by Kwameghana · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-village-family.jpg" alt="A family gathered beneath a tree in northern Ghana." loading="eager" class="figure-img">
+<figcaption>
+A family in northern Ghana; illustrative and not connected with the people discussed in this essay. Photo <a href="https://commons.wikimedia.org/wiki/File:A_family_in_a_village.jpg">A family in a village</a> by Kwameghana, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # And Still, I Had to Smile
 

@@ -1,10 +1,22 @@
 ---
 title: "Even Michael Has a Point"
-description: "A personal reflection on friendship, disagreement, independent judgement, and consistent standards of accountability."
+description: "A disagreement with a friend made me reconsider how consistently I apply my standards of accountability."
 title-block-style: none
+date: 2024-11-01
+categories: ["Ghana", "Friendship"]
+image: "../assets/story-covers/friends-family.jpg"
+image-alt: "Friends gathered together in Ghana."
+cover-credit: "Photo by Kwameghana · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/friends-family.jpg" alt="Friends gathered together in Ghana." loading="eager" class="figure-img">
+<figcaption>
+Illustrative photograph of a gathering in Ghana; the people shown are not the author or his friends. Photo <a href="https://commons.wikimedia.org/wiki/File:Family_and_friends.jpg">Family and friends</a> by Kwameghana, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # Even Michael Has a Point
 

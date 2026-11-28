@@ -1,10 +1,22 @@
 ---
 title: "Ghana, What Are We Celebrating?"
-description: "A personal reflection on Ghana's Independence Day, the economic independence of young Ghanaians, and the opportunities they hope to find at home."
+description: "On Independence Day, I kept thinking about how difficult it can be for young Ghanaians to build a life at home."
 title-block-style: none
+date: 2025-03-01
+categories: ["Ghana", "Public life"]
+image: "../assets/story-covers/independence-square.jpg"
+image-alt: "Independence Arch at Black Star Square in Accra."
+cover-credit: "Photo by George Appiah · CC BY 2.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/independence-square.jpg" alt="Independence Arch at Black Star Square in Accra." loading="eager" class="figure-img">
+<figcaption>
+Independence Square, Accra; the image is illustrative and not from the events described. Photo <a href="https://commons.wikimedia.org/wiki/File:Independence_Square_-_Accra,_Ghana.jpg">Independence Square - Accra, Ghana</a> by George Appiah, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.
+</figcaption>
+</figure>
 
 # Ghana, What Are We Celebrating?
 

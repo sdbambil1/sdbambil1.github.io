@@ -1,10 +1,22 @@
 ---
 title: "The God I Sometimes Forget"
-description: "A personal reflection on faith, friendship, and learning to trust God in the midst of uncertainty."
+description: "An ordinary conversation with friends brought me back to a question of faith I had been overlooking."
 title-block-style: none
+date: 2024-11-01
+categories: ["Faith"]
+image: "../assets/story-covers/holy-trinity-accra.jpg"
+image-alt: "Holy Trinity Cathedral in Accra."
+cover-credit: "Photo by Shahadusadik · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/holy-trinity-accra.jpg" alt="Holy Trinity Cathedral in Accra." loading="eager" class="figure-img">
+<figcaption>
+Holy Trinity Cathedral, Accra; an illustrative image, not associated with the events in this essay. Photo <a href="https://commons.wikimedia.org/wiki/File:Holy_Trinity_church_Accra.jpg">Holy Trinity church Accra</a> by Shahadusadik, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # The God I Sometimes Forget
 

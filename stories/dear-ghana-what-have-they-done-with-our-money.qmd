@@ -1,10 +1,22 @@
 ---
 title: "Dear Ghana, What Have They Done with Our Money?"
-description: "An Independence Day open letter reflecting on public expenditure, opportunity costs, and accountability in the management of Ghana's national resources."
+description: "An Independence Day letter weighs public spending against the opportunities many young Ghanaians still lack."
 title-block-style: none
+date: 2024-03-01
+categories: ["Ghana", "Public life"]
+image: "../assets/story-covers/accra-market.jpg"
+image-alt: "A busy market in Accra, Ghana."
+cover-credit: "Photo by Amuzujoe · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/accra-market.jpg" alt="A busy market in Accra, Ghana." loading="eager" class="figure-img">
+<figcaption>
+A market scene in Accra; an illustrative view, not documentation of the events discussed. Photo <a href="https://commons.wikimedia.org/wiki/File:Market_Accra.jpg">Market Accra</a> by Amuzujoe, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # Dear Ghana, What Have They Done with Our Money?
 

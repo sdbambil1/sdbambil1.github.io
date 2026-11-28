@@ -1,10 +1,22 @@
 ---
 title: "Be Excellent Where You Are"
-description: "A personal reflection on the compounding value of learning, research, professional development, and growth in character."
+description: "Learning, research, and professional growth have taught me to take each opportunity seriously."
 title-block-style: none
+date: 2026-10-01
+categories: ["Education", "Work"]
+image: "../assets/story-covers/forest-tamale.jpg"
+image-alt: "A green forest landscape in Tamale, Ghana."
+cover-credit: "Photo by Abdul-Rauf Moshie · CC BY 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/forest-tamale.jpg" alt="A green forest landscape in Tamale, Ghana." loading="eager" class="figure-img">
+<figcaption>
+A forest landscape in Tamale; an illustrative image, not a place or event described in this essay. Photo <a href="https://commons.wikimedia.org/wiki/File:Green_Forest,_Tamale.jpg">Green Forest, Tamale</a> by Abdul-Rauf Moshie, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+</figcaption>
+</figure>
 
 # Be Excellent Where You Are
 

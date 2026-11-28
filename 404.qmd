@@ -1,0 +1,11 @@
+---
+title: "Page not found"
+description: "This page is no longer available. Return to Silas Bambil's academic website."
+title-block-style: none
+---
+
+# Page not found
+
+The page you requested is unavailable or may have moved.
+
+[Return to the home page](index.html)

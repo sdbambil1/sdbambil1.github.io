@@ -1,10 +1,22 @@
 ---
 title: "Beyond Being Right"
-description: "Reflections on intellectual humility, listening, and extending grace to people whose experiences and circumstances differ from our own."
+description: "Being right about a problem did not teach me how to understand people whose experiences differ from mine."
 title-block-style: none
+date: 2025-12-01
+categories: ["Friendship", "Reflection"]
+image: "../assets/story-covers/community-meeting.jpg"
+image-alt: "People taking part in a community meeting in northern Ghana."
+cover-credit: "Photo by Qulat96 · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/community-meeting.jpg" alt="People taking part in a community meeting in northern Ghana." loading="eager" class="figure-img">
+<figcaption>
+A community meeting in northern Ghana; illustrative and unrelated to the people or events in this essay. Photo <a href="https://commons.wikimedia.org/wiki/File:A_village_community_development_meeting_in_northern_Ghana.jpg">A village community development meeting in northern Ghana</a> by Qulat96, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # Beyond Being Right
 

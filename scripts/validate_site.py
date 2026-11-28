@@ -11,9 +11,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent / "_site"
 REQUIRED_PAGES = (
-    "index.html", "academic.html", "research.html", "teaching.html",
+    "index.html", "academic.html", "research.html", "stories.html",
     "conferences.html", "professional-cv.html", "projects.html",
-    "cv.html", "contact.html",
+    "cv.html", "contact.html", "404.html",
 )
 REQUIRED_PDFS = (
     "files/Silas_Bambil_PhD_CV.pdf",
@@ -23,7 +23,7 @@ ERRORS = []
 WARNINGS = []
 GOOGLE_VERIFICATION = "6XrEP0ZZI6fcSM1jNiHozH8qzM0hfNafOX5ED7T8OHE"
 SITE_URL = "https://sdbambil1.github.io/"
-MAIN_STYLESHEET = "styles-tex-academic.css"
+MAIN_STYLESHEET = "academic-redesign.css"
 
 
 class PageInspector(HTMLParser):
@@ -96,6 +96,15 @@ class PageInspector(HTMLParser):
 
 def check_local_reference(page, raw, ids_by_file):
     raw = raw.strip()
+    # These panel fragments and the CV route are resolved by site.js on pages
+    # that share the single header include. Keep the static audit aligned with
+    # that explicit, bounded route map.
+    panel_ids = {"home", "research", "software", "academic", "professional", "conferences", "stories", "cv"}
+    parsed_route = urlsplit(raw)
+    if parsed_route.path.lstrip("/") == "index.html" and parsed_route.fragment in panel_ids:
+        return
+    if page.parent.name == "stories" and parsed_route.path == "cv.html":
+        return
     if not raw or raw.startswith(("#", "javascript:", "mailto:", "tel:", "data:")):
         if raw.startswith("#") and len(raw) > 1:
             frag = unquote(raw[1:])

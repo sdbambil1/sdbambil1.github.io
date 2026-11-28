@@ -1,10 +1,22 @@
 ---
 title: "Even Then, I Was Grateful"
-description: "A personal reflection on faith and gratitude during a period of professional disappointment, financial uncertainty, and delayed plans."
+description: "Faith and gratitude stayed with me through unemployment, financial uncertainty, and plans that took longer than expected."
 title-block-style: none
+date: 2024-12-01
+categories: ["Faith", "Work"]
+image: "../assets/story-covers/atlanta-skyline.jpg"
+image-alt: "Atlanta skyline at dawn, photographed from Jackson Street Bridge."
+cover-credit: "Photo by Shawn M. Kent · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/atlanta-skyline.jpg" alt="Atlanta skyline at dawn, photographed from Jackson Street Bridge." loading="eager" class="figure-img">
+<figcaption>
+Atlanta at dawn; this is a cityscape, not a photograph of the author or a specific event. Photo <a href="https://commons.wikimedia.org/wiki/File:Atlanta,_Georgia_Skyline.jpg">Atlanta, Georgia Skyline</a> by Shawn M. Kent, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # Even Then, I Was Grateful
 

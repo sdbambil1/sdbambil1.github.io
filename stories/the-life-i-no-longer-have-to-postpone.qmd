@@ -1,10 +1,22 @@
 ---
 title: "The Life I No Longer Have to Postpone"
-description: "Reflections on how moving to America changed my understanding of financial security, marriage, and building a life together."
+description: "Moving to America changed how much financial security I thought I needed before getting married."
 title-block-style: none
+date: 2024-11-01
+categories: ["Relationships", "Reflection"]
+image: "../assets/story-covers/ghana-family-meal.jpg"
+image-alt: "Hands sharing a Ghanaian meal."
+cover-credit: "Photo by Kwameghana · CC BY-SA 4.0"
 ---
 
-[← All stories](../index.qmd#panel-stories)
+[← All stories](../stories.html)
+
+<figure class="story-cover figure">
+<img src="../assets/story-covers/ghana-family-meal.jpg" alt="Hands sharing a Ghanaian meal." loading="eager" class="figure-img">
+<figcaption>
+A shared meal in Ghana; the people shown are not the author or his family. Photo <a href="https://commons.wikimedia.org/wiki/File:Eating_together_as_a_family.jpg">Eating together as a family</a> by Kwameghana, via Wikimedia Commons; resized for this site. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+</figcaption>
+</figure>
 
 # The Life I No Longer Have to Postpone
 

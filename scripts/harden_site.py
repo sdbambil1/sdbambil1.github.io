@@ -4,12 +4,15 @@ GitHub Pages serves static files; response headers are controlled by GitHub.
 The active policy here is delivered by HTML metadata, not a custom server.
 """
 from pathlib import Path
+import shutil
 from html import escape,unescape
 import re,hashlib,base64
 
 root=Path(__file__).resolve().parent.parent
 out=root/'_site'
-files=sorted(out.glob('*.html'))
+if (out/'public').is_dir():
+    shutil.rmtree(out/'public')
+files=sorted(out.rglob('*.html'))
 if not files:raise SystemExit('Render the Quarto site first.')
 def digest(s):return "'sha256-"+base64.b64encode(hashlib.sha256(s.encode('utf-8')).digest()).decode()+"'"
 script_hashes=set()
@@ -34,7 +37,6 @@ policy="; ".join([
  "form-action 'none'",
  "object-src 'none'",
  "frame-ancestors 'none'",
- "upgrade-insecure-requests"
 ])
 # frame-ancestors only works as an HTTP header, so omit it from the fallback meta.
 meta_policy=policy.replace("; frame-ancestors 'none'",'')
