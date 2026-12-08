@@ -64,7 +64,7 @@ Simulation studies and an application to structure-fire damage records from the 
 
 <div id="ridgeshift-research" class="section level3">
 
-### ridgeShift: Evaluating Ridge-Regression Model Updating and Target-Sample Allocation in R
+### ridgeShift: Model Updating, Selection and Target-Sample Allocation in R
 
 **Silas Bambil, Shudeshna Nandy, and Yasmeen Babagana**
 
@@ -72,11 +72,11 @@ Simulation studies and an application to structure-fire damage records from the 
 
 When a regression model is transferred to another population, a limited target sample must support both candidate estimation and model selection. Allocating additional observations to estimation may improve candidate predictors while reducing the information available for selecting among them.
 
-The study examines this allocation problem within ridge-regression model updating. Its framework distinguishes candidate construction from candidate selection and characterizes their contributions to predictive risk through allocation and selection-regret decompositions.
+The study examines this allocation problem within ridge-regression model updating. Its framework distinguishes candidate construction from candidate selection and characterizes their contributions to predictive risk through allocation and selection-regret decompositions. In the Ames Housing application, the target-only candidate has the lowest held-out RMSE, whereas pooled ridge has the lowest MAE.
 
 Numerical verification, computational benchmarking, controlled simulations, and an empirical application to Beijing PM2.5 data support the investigation.
 
-[Associated statistical software](./software.html#ridge-package)
+[Associated statistical software](./software.html#ridge-package) · [Public repository](https://github.com/sdbambil1/ridgeShift)
 
 </div>
 

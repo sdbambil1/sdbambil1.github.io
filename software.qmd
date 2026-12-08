@@ -12,7 +12,7 @@ title-block-style: none
 
 **Authors:** Silas Bambil, Shudeshna Nandy, and Yasmeen Babagana.
 
-**Status:** Frozen, locally qualified release; not submitted for external distribution.
+**Status:** Frozen 0.4.2 release; privately maintained and locally qualified, with the public repository available for source and documentation access. It has not been submitted to CRAN.
 
 ridgeShift is an R framework for updating predictive regression models when the target population has shifted and only a limited number of recent labeled observations are available. It supports five candidate strategies for Gaussian linear ridge updating, logistic ridge updating, and optional fixed-penalty LASSO or Elastic Net for cross-sectional updates through `glmnet`.
 
@@ -26,7 +26,7 @@ Additional components assess selection stability, predictor and outcome diagnost
 
 The frozen 0.4.2 archive is locally qualified and its recorded installation was functionally verified. Its qualification record reports no errors or warnings and one NOTE. It has not been submitted to CRAN or otherwise approved for public distribution.
 
-[Associated manuscript](./research.html#ridgeshift-research)
+[Associated manuscript](./research.html#ridgeshift-research) · [Public repository](https://github.com/sdbambil1/ridgeShift)
 
 </div>
 
