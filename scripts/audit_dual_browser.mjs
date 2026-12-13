@@ -9,8 +9,11 @@ const root=resolve(process.argv[2]);const kind=process.argv[3];const screenshots
 mkdirSync(screenshots,{recursive:true});
 const routes=["index.html","research.html","software.html","academic.html","professional-cv.html","conferences.html","cv.html","stories.html","bambaganaci.html","projects.html","contact.html",...readdirSync(join(root,"stories")).filter(x=>x.endsWith(".html")).map(x=>"stories/"+x)];
 if(routes.filter(p=>p.startsWith("stories/")).length!==19)throw Error("Unexpected story inventory");
-const origin="http://127.0.0.1:8765";
-const server=spawn("python3",["-m","http.server","8765","--bind","127.0.0.1","--directory",root],{stdio:"ignore"});
+const prefix=(process.argv[4]||"").replace(/\/$/,"");
+if(prefix && prefix!=="/astro")throw Error("Unexpected preview prefix");
+const origin="http://127.0.0.1:8765"+prefix;
+const servedRoot=prefix?resolve(root,".."):root;
+const server=spawn("python3",["-m","http.server","8765","--bind","127.0.0.1","--directory",servedRoot],{stdio:"ignore"});
 let browser;const failures=[];
 try{
   let ready=false;for(let i=0;i<40;i++){try{if((await fetch(origin+"/index.html")).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,250));}if(!ready)throw Error("Preview unavailable");
@@ -53,7 +56,7 @@ try{
     const destination=await researchLink.getAttribute("href");
     const target=await researchLink.getAttribute("target");
     await researchLink.click();
-    await page.waitForURL(url=>url.pathname==="/research.html",{timeout:5000}).catch(()=>failures.push("Direct research navigation failed: href="+destination+" target="+target+" actual="+page.url()+" tabs="+ctx.pages().map(p=>p.url()).join(",")));
+    await page.waitForURL(url=>url.pathname===prefix+"/research.html",{timeout:5000}).catch(()=>failures.push("Direct research navigation failed: href="+destination+" target="+target+" actual="+page.url()+" tabs="+ctx.pages().map(p=>p.url()).join(",")));
     await ctx.close();
   }
   if(failures.length){console.error(failures.join("\n"));process.exitCode=1;}else console.log("PASS: responsive layout, theme controls, legacy navigation and serious/critical axe checks.");

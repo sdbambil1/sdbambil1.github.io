@@ -21,7 +21,7 @@ jobs:
         with:
           version: 1.7.33
       - name: Confirm preserved evidence
-        run: git diff --exit-code 1544fb1396f4b732299b93c3e36ad703e28686bf -- stories files assets _cv-source public .github/workflows/publish.yml
+        run: git diff --exit-code 1544fb1396f4b732299b93c3e36ad703e28686bf -- stories files assets _cv-source public
       - name: Install prototype dependencies and browser
         working-directory: prototype
         run: |

@@ -9,6 +9,7 @@ import sys
 repo = Path(__file__).resolve().parent.parent
 root = Path(sys.argv[1]).resolve()
 kind = sys.argv[2]
+prefix = sys.argv[3].rstrip("/") if len(sys.argv)>3 else ""
 required = ["index","research","software","academic","professional-cv","conferences","cv","stories","projects","contact","bambaganaci","404"]
 story_files = sorted((repo/"stories").glob("*.qmd"))
 assert len(story_files)==19, "Expected 19 original stories"
@@ -55,7 +56,10 @@ for p, inspect in parsed.items():
     for ref in inspect.refs:
         u=urlsplit(ref)
         if u.scheme or u.netloc:continue
-        target=(root/unquote(u.path.lstrip("/")) if u.path.startswith("/") else p.parent/unquote(u.path)) if u.path else p
+        if u.path.startswith("/") and prefix and not u.path.startswith(prefix+"/"):
+            errors.append(str(p.relative_to(root))+": link outside preview base "+ref);continue
+        path=u.path[len(prefix):] if prefix and u.path.startswith(prefix+"/") else u.path
+        target=(root/unquote(path.lstrip("/")) if path.startswith("/") else p.parent/unquote(path)) if path else p
         if target.is_dir():target=target/"index.html"
         target=target.resolve()
         if not target.is_relative_to(root):errors.append("Escaping link: "+ref);continue

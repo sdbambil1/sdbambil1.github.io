@@ -1190,3 +1190,8 @@ html[data-academic-theme="dark"] .quarto-grid-item .card-body p{background:var(-
 html[data-academic-theme="dark"] .quarto-grid-item .listing-title{color:var(--link)!important}
 html[data-academic-theme="dark"] pre.sourceCode,html[data-academic-theme="dark"] div.sourceCode,html[data-academic-theme="dark"] pre.sourceCode code{background:#19283b!important;color:var(--ink)!important}
 html[data-academic-theme="dark"] pre.sourceCode code span{color:var(--ink)!important;background:transparent!important}
+
+/* Preserve the original colors; distinguish prose links by decoration. */
+main p a:not(.editorial-action):not(.quarto-grid-link),
+main li a:not(.quarto-grid-link), main figcaption a,
+main table a:not(.quarto-grid-link){text-decoration:underline!important;text-underline-offset:.15em}

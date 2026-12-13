@@ -1,6 +1,7 @@
 ---
 import "../../../redesign/prototype.css";
 const { page, stories } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const isStory = page.slug.startsWith("stories/");
 const isArchive = page.slug === "stories";
 const nav = [["Home","index"],["Research","research"],["Software","software"],["Academic","academic"],["Professional","professional-cv"],["Conferences","conferences"],["Stories","stories"],["CV","cv"]];
@@ -20,18 +21,18 @@ const time = isStory ? Math.max(1,Math.ceil(page.html.replace(/<[^>]*>/g," ").sp
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={page.description} />
   <meta name="robots" content="noindex,nofollow" />
-  <link rel="icon" href="/assets/favicon.svg" />
+  <link rel="icon" href={base+"/assets/favicon.svg"} />
   <title>{page.slug==="index" ? "Silas Bambil" : title+" — Silas Bambil"}</title>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
   <header>
     <p class="masthead-kicker">STATISTICS / RISK / FINANCE</p>
-    <p class="identity"><a href="/index.html">Silas Bambil</a></p>
+    <p class="identity"><a href={base+"/index.html"}>Silas Bambil</a></p>
     <p class="affiliation">Graduate Student in Mathematics (Statistics) · Georgia State University</p>
     <p class="profiles"><a href="https://github.com/sdbambil1">GitHub</a> · <a href="https://orcid.org/0009-0002-5110-8102">ORCID</a> · <a href="mailto:sdbambil98@gmail.com">Email</a> · <a href="tel:+14044687274">Telephone</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Georgia%20State%20University%2C%20Atlanta%2C%20Georgia">Atlanta</a></p>
     <nav aria-label="Main navigation">
-      {nav.map(([label,slug])=><a href={"/"+slug+".html"} aria-current={current===slug?"page":undefined}>{label}</a>)}
+      {nav.map(([label,slug])=><a href={base+"/"+slug+".html"} aria-current={current===slug?"page":undefined}>{label}</a>)}
     </nav>
   </header>
   <main id="main" class:list={[isStory&&"story-page",isArchive&&"archive-page"]}>
@@ -47,12 +48,12 @@ const time = isStory ? Math.max(1,Math.ceil(page.html.replace(/<[^>]*>/g," ").sp
       </div>
       <p id="story-count" role="status">{stories.length} stories</p>
       <ol class="archive-list">
-        {stories.map(s=><li data-story data-search={(s.title+" "+s.description+" "+s.categories.join(" ")).toLowerCase()} data-category={s.categories.join("|")}><time datetime={s.date}>{new Date(s.date+"T00:00:00Z").toLocaleDateString("en",{year:"numeric",month:"long",timeZone:"UTC"})}</time><h2><a href={"/"+s.slug+".html"}>{s.title}</a></h2><p>{s.description}</p></li>)}
+        {stories.map(s=><li data-story data-search={(s.title+" "+s.description+" "+s.categories.join(" ")).toLowerCase()} data-category={s.categories.join("|")}><time datetime={s.date}>{new Date(s.date+"T00:00:00Z").toLocaleDateString("en",{year:"numeric",month:"long",timeZone:"UTC"})}</time><h2><a href={base+"/"+s.slug+".html"}>{s.title}</a></h2><p>{s.description}</p></li>)}
       </ol>
     </section>}
     {isStory && <nav class="story-nav" aria-label="Adjacent stories">
-      {previous && <a href={"/"+previous.slug+".html"}>Previous: {previous.title}</a>}
-      {next && <a href={"/"+next.slug+".html"}>Next: {next.title}</a>}
+      {previous && <a href={base+"/"+previous.slug+".html"}>Previous: {previous.title}</a>}
+      {next && <a href={base+"/"+next.slug+".html"}>Next: {next.title}</a>}
     </nav>}
   </main>
   <footer>
@@ -72,9 +73,10 @@ const time = isStory ? Math.max(1,Math.ceil(page.html.replace(/<[^>]*>/g," ").sp
     let saved:string|null=null;try{saved=localStorage.getItem(key);}catch{}
     apply(saved==="light"||saved==="dark"?saved:system.matches?"dark":"light");
     controls.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.theme==="dark"?"dark":"light",true)));
-    if(location.pathname==="/"||location.pathname.endsWith("/index.html")){
+    const siteBase=import.meta.env.BASE_URL.replace(/\/$/, "");
+    if([siteBase,siteBase+"/",siteBase+"/index.html"].includes(location.pathname)){
       const map:Record<string,string>={research:"research",software:"software",academic:"academic",professional:"professional-cv",conferences:"conferences",stories:"stories",cv:"cv","statistical-software":"software","academic-profile":"academic","professional-experience":"professional-cv","conference-record":"conferences","curriculum-vitae":"cv"};
-      function legacy(){const id=location.hash.slice(1);if(Object.hasOwn(map,id))location.replace("/"+map[id]+".html");}
+      function legacy(){const id=location.hash.slice(1);if(Object.hasOwn(map,id))location.replace(siteBase+"/"+map[id]+".html");}
       legacy();addEventListener("hashchange",legacy);
     }
     const search=document.querySelector<HTMLInputElement>("#story-search");
