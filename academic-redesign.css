@@ -96,16 +96,6 @@ main#quarto-document-content {
   color: var(--muted);
 }
 
-.identity-portrait {
-  width: 108px;
-  max-width: 26%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border: 0;
-  border-radius: 2px;
-}
-
 .identity-links {
   margin-top: 9px;
 }
@@ -452,10 +442,6 @@ html[data-academic-theme="dark"] td {
   .identity-affiliation,
   .identity-institution {
     font-size: 14px;
-  }
-
-  .identity-portrait {
-    width: 76px;
   }
 
   .academic-tabs {
@@ -1189,8 +1175,6 @@ pre,code,kbd,samp{font-family:"Latin Modern Mono",monospace!important}
   :root{--type-name:26px;--type-h1:28px;--type-h2:22px;--type-h3:19px;--type-body:17px;--type-nav:15px;--type-meta:14px;--type-leading:1.65}
 }
 
-.home-portrait{float:right;width:min(24%,210px);height:auto;margin:0 0 1.25rem 2rem;border-radius:0}
-@media(max-width:600px){.home-portrait{float:none;width:140px;max-width:100%;display:block;margin:0 0 1rem}}
 
 /* Visual corrections from rendered browser screenshots. */
 footer.nav-footer, footer.footer:has(.nav-footer){display:none!important}

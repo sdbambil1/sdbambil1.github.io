@@ -12,6 +12,9 @@ root=Path(__file__).resolve().parent.parent
 out=root/'_site'
 if (out/'public').is_dir():
     shutil.rmtree(out/'public')
+# Remove any stale generated portrait copies, never the canonical source asset.
+for portrait in out.rglob('silas-bambil-portrait.jpeg'):
+ if portrait.is_file():portrait.unlink()
 files=sorted(out.rglob('*.html'))
 if not files:raise SystemExit('Render the Quarto site first.')
 def digest(s):return "'sha256-"+base64.b64encode(hashlib.sha256(s.encode('utf-8')).digest()).decode()+"'"

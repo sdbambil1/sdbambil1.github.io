@@ -14,6 +14,16 @@ story_files = sorted((repo/"stories").glob("*.qmd"))
 assert len(story_files)==19, "Expected 19 original stories"
 required += ["stories/"+p.stem for p in story_files]
 errors = []
+portrait_name = "silas-bambil-portrait.jpeg"
+portrait = repo/"assets"/portrait_name
+portrait_bytes = portrait.read_bytes()
+for asset in root.rglob("*"):
+    if not asset.is_file(): continue
+    if asset.name.lower() == portrait_name or (asset.stat().st_size == len(portrait_bytes) and asset.read_bytes() == portrait_bytes):
+        errors.append("Excluded personal photograph in "+str(asset.relative_to(root)))
+    if asset.suffix.lower() in (".html",".css",".js",".json",".xml",".svg"):
+        if portrait_name in asset.read_text(encoding="utf-8",errors="replace").lower():
+            errors.append("Excluded personal photograph reference in "+str(asset.relative_to(root)))
 for route in required:
     if not (root/(route+".html")).is_file(): errors.append("Missing page: "+route)
 for path in ("files/Silas_Bambil_PhD_CV.pdf","files/Silas_Bambil_Professional_CV.pdf"):

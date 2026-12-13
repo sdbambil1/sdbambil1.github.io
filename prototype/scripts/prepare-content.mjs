@@ -44,7 +44,7 @@ const stories=pages.filter(p=>p.slug.startsWith("stories/")).sort((a,b)=>b.date.
 for(const story of stories) {
   if(!story.date.match(/^\d{4}-\d{2}-\d{2}$/)) throw new Error("Unexpected story date: "+story.slug+" "+story.date);
 }
-for(const path of ["assets/fonts","assets/story-covers","assets/favicon.svg","assets/silas-bambil-portrait.jpeg","files/Silas_Bambil_PhD_CV.pdf","files/Silas_Bambil_Professional_CV.pdf"]){
+for(const path of ["assets/fonts","assets/story-covers","assets/favicon.svg","files/Silas_Bambil_PhD_CV.pdf","files/Silas_Bambil_Professional_CV.pdf"]){
   const dest=join(publicDir,path);mkdirSync(join(dest,".."),{recursive:true});cpSync(join(canonical,path),dest,{recursive:true,filter:p=>!p.endsWith(".md")});
 }
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));

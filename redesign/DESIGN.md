@@ -16,3 +16,6 @@ Before merging: render Quarto; verify hardening and static validation; update st
 
 ## Rendered review
 The second validation completed the Astro build and browser checks. Quarto passed the static build but preview navigation was observed opening a separate tab because of automatic external-link handling. First-round screenshots also exposed an extra generated footer and displaced archive category sidebar. The corrective review disables that link transformation, retains one footer, moves the archive category widget into reading order, restores explicit page headings and preserves story photograph aspect ratios. These latest changes require fresh validation.
+
+## Personal photograph policy
+Both website implementations must use a text-only academic identity and homepage. Do not render, reference or distribute the author's portrait in generated website output or metadata. Preserve the original source photograph and unrelated story illustrations; validate that the portrait is absent from the built sites.
