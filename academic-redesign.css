@@ -1150,32 +1150,6 @@ pre {
 
 
 
-/* Editorial redesign: existing Latin Modern assets; stage-one override. */
-@font-face{font-family:"Latin Modern Roman";src:url("assets/fonts/lmroman-regular-webfont.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:"Latin Modern Roman";src:url("assets/fonts/lmroman-bold-webfont.woff") format("woff");font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:"Latin Modern Roman";src:url("assets/fonts/lmroman-italic-webfont.woff") format("woff");font-style:italic;font-weight:400;font-display:swap}
-@font-face{font-family:"Latin Modern Roman";src:url("assets/fonts/lmroman-bolditalic-webfont.woff") format("woff");font-style:italic;font-weight:700;font-display:swap}
-@font-face{font-family:"Latin Modern Mono";src:url("assets/fonts/lmmono-regular-webfont.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
-:root{
-  --academic-typeface:"Latin Modern Roman",Georgia,serif;
-  --console-font:var(--academic-typeface);
-  --paper:#f9f8f4;--ink:#202522;--link:#34556b;--muted:#53615f;--rule:#cfcac0;--focus:#174d82;
-  --type-name:32px;--type-h1:32px;--type-h2:25px;--type-h3:21px;--type-body:18px;--type-nav:16px;--type-meta:15px;--type-leading:1.7;
-}
-html[data-academic-theme="dark"]{
-  --paper:#171b20;--ink:#e8e5de;--link:#9cbacb;--muted:#b7bfc4;--rule:#46505a;--focus:#9cbacb;
-}
-body,main p,main li{font-family:var(--academic-typeface)!important;line-height:var(--type-leading)}
-main p,main ul,main ol{max-width:72ch}
-main a:not(.quarto-grid-link){text-decoration:underline;text-underline-offset:.18em}
-pre,code,kbd,samp{font-family:"Latin Modern Mono",monospace!important}
-.academic-tab{font-weight:400}
-.academic-tab.is-active{font-weight:700}
-@media(max-width:600px){
-  :root{--type-name:26px;--type-h1:28px;--type-h2:22px;--type-h3:19px;--type-body:17px;--type-nav:15px;--type-meta:14px;--type-leading:1.65}
-}
-
-
 /* Visual corrections from rendered browser screenshots. */
 footer.nav-footer, footer.footer:has(.nav-footer){display:none!important}
 #quarto-content > #quarto-margin-sidebar:has(.quarto-listing-category){display:none!important}
@@ -1193,41 +1167,26 @@ main:has(.story-cover) .story-cover,main:has(.story-cover) .story-navigation,mai
 main:has(.story-cover) .story-cover img{width:auto;max-width:100%;height:auto;max-height:440px;aspect-ratio:auto;background:transparent}
 html[data-academic-theme="dark"] main:has(.story-cover) .story-cover img{background:transparent}
 
-/* Editorial identity: typography, deliberate hierarchy, restrained color, useful links. */
-:root{--paper:#f5f2e9;--ink:#202b26;--link:#17583f;--muted:#495b50;--rule:#b8bdb0;--focus:#17583f;--editorial-accent:#17583f;--editorial-on-accent:#fff;--editorial-panel:#e8ece3}
-html[data-academic-theme="dark"],:root[data-theme="dark"]{--paper:#141e1a;--ink:#f1f0e6;--link:#a8ddbc;--muted:#c0cbc1;--rule:#53685c;--focus:#a8ddbc;--editorial-accent:#a8ddbc;--editorial-on-accent:#14231b;--editorial-panel:#22342b}
-body{border-top:8px solid var(--editorial-accent)}
-.masthead-kicker{font:700 12px/1.4 system-ui,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)!important;margin:0 0 .75rem!important}
-.editorial-lead{font-size:clamp(23px,3vw,34px)!important;line-height:1.28!important;color:var(--ink)!important;max-width:36ch!important;margin:0 0 1.75rem!important}
-a.editorial-action{display:inline-block;background:var(--editorial-accent);color:var(--editorial-on-accent)!important;text-decoration:none!important;padding:.6rem 1.15rem;font:600 15px/1.5 system-ui,sans-serif;margin:.25rem .85rem .25rem 0;border:1px solid var(--editorial-accent)}
-a.editorial-secondary{display:inline-block;font:500 15px/1.5 system-ui,sans-serif;padding:.4rem .35rem}
-main table{width:100%;max-width:100%;border-collapse:collapse}
-main table th{background:var(--editorial-panel);color:var(--ink);font-weight:700}
-main table td,main table th{padding:.65rem .75rem;border-bottom:1px solid var(--rule);vertical-align:top}
-main table a{color:var(--link)}
-@media(max-width:600px){body{border-top-width:5px}.editorial-lead{font-size:23px!important}.masthead-kicker{letter-spacing:.09em}main table td,main table th{padding:.4rem;font-size:14px;overflow-wrap:anywhere}}
-@media print{body{border:0}.editorial-action{background:none!important;color:#000!important}}
 
-:root{--type-name:clamp(36px,5.3vw,66px);--type-h1:clamp(33px,4vw,49px);--type-h2:27px;--type-h3:22px;--type-body:19px;--type-nav:15px;--type-leading:1.65;--academic-width:1060px}
-html[data-academic-theme="dark"] #quarto-content,html[data-academic-theme="dark"] body{background:var(--paper)!important}
-.academic-identity{padding:12px 0 23px!important;border-bottom:0!important}
-.identity-name{font-size:var(--type-name)!important;line-height:1.05!important;font-weight:700!important;letter-spacing:-.045em!important;margin:0 0 .7rem!important}
-.identity-affiliation,.identity-institution{font-family:system-ui,sans-serif!important;font-size:14px!important;color:var(--muted)!important}
-.academic-tabs{margin-bottom:2.25rem!important;border-top:1px solid var(--rule)!important;border-bottom:1px solid var(--rule)!important}
-.academic-tab-links{gap:0 1.5rem!important}
-.academic-tab{font-family:system-ui,sans-serif!important;font-size:14px!important;color:var(--ink)!important;padding:12px 0!important}
-.academic-tab.is-active{color:var(--link)!important;border-bottom-color:var(--link)!important;font-weight:700!important}
-main h1{font-size:var(--type-h1)!important;line-height:1.1!important;letter-spacing:-.025em!important;font-weight:700!important;margin:0 0 1.3rem!important}
-main h2{font-size:var(--type-h2)!important;border-bottom:1px solid var(--rule)!important;padding-bottom:.5rem!important;margin-top:2rem!important}
-main h3{font-size:var(--type-h3)!important;font-weight:700!important}
-main #manuscripts-in-preparation .level3, main #earlier-research .level3{padding-bottom:1.35rem;border-bottom:1px solid var(--rule)}
-main p.editorial-lead{max-width:36ch}
+/* Editorial organization within the original visual identity. */
+.masthead-kicker{font:inherit;font-size:12px!important;line-height:1.5!important;letter-spacing:.06em;color:var(--muted)!important;margin:0 0 .5rem!important}
+.editorial-lead{font:inherit;font-weight:600!important;line-height:1.6!important;color:var(--ink)!important;max-width:72ch!important;margin:0 0 1.25rem!important}
+a.editorial-action{display:inline-block;background:var(--link);color:var(--paper)!important;text-decoration:none!important;padding:.5rem .9rem;font:inherit;border:1px solid var(--link);margin:.25rem .6rem .25rem 0}
+a.editorial-secondary{display:inline-block;font:inherit;padding:.35rem .25rem;color:var(--link)}
+main p,main ul,main ol{max-width:78ch}
+main a:not(.quarto-grid-link){text-underline-offset:.15em}
+main #manuscripts-in-preparation .level3, main #earlier-research .level3{padding-bottom:1rem;border-bottom:1px solid var(--rule)}
+main table:not(.quarto-grid-item table){max-width:100%;border-collapse:collapse}
+main table:not(.quarto-grid-item table) th,main table:not(.quarto-grid-item table) td{background:var(--paper);color:var(--ink);padding:.55rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+@media(max-width:600px){main table:not(.quarto-grid-item table) th,main table:not(.quarto-grid-item table) td{padding:.4rem;font-size:13px;overflow-wrap:anywhere}}
+@media print{a.editorial-action{background:none!important;color:inherit!important}}
+
+/* Preserve the original dark palette and make generated content readable. */
 html[data-academic-theme="dark"] .quarto-grid-item.card,
 html[data-academic-theme="dark"] .quarto-grid-item .card-body,
 html[data-academic-theme="dark"] .quarto-grid-item .card-text,
 html[data-academic-theme="dark"] .quarto-grid-item .card-title,
 html[data-academic-theme="dark"] .quarto-grid-item .card-body p{background:var(--paper)!important;color:var(--ink)!important}
 html[data-academic-theme="dark"] .quarto-grid-item .listing-title{color:var(--link)!important}
-html[data-academic-theme="dark"] pre.sourceCode,html[data-academic-theme="dark"] div.sourceCode,html[data-academic-theme="dark"] pre.sourceCode code{background:#22342b!important;color:#f1f0e6!important}
-html[data-academic-theme="dark"] pre.sourceCode code span{color:#f1f0e6!important;background:transparent!important}
-@media(max-width:600px){:root{--type-name:36px;--type-h1:33px;--type-h2:24px;--type-h3:20px;--type-body:17px}.academic-tab-links{gap:0 .9rem!important}.academic-tab{font-size:13px!important;padding:9px 0!important}.academic-identity{padding-top:0!important}.academic-tabs{margin-bottom:1.5rem!important}}
+html[data-academic-theme="dark"] pre.sourceCode,html[data-academic-theme="dark"] div.sourceCode,html[data-academic-theme="dark"] pre.sourceCode code{background:#19283b!important;color:var(--ink)!important}
+html[data-academic-theme="dark"] pre.sourceCode code span{color:var(--ink)!important;background:transparent!important}

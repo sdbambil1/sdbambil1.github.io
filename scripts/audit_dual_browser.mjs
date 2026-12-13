@@ -35,6 +35,9 @@ try{
           const button=page.locator(ctl).first();
           if(!await button.count()){failures.push(route+" missing theme control");continue;}
           await button.click();
+          const visual=await page.evaluate(()=>({paper:getComputedStyle(document.documentElement).getPropertyValue("--paper").trim().toLowerCase(),ink:getComputedStyle(document.documentElement).getPropertyValue("--ink").trim().toLowerCase(),link:getComputedStyle(document.documentElement).getPropertyValue("--link").trim().toLowerCase(),font:getComputedStyle(document.body).fontFamily}));
+          const expected=theme==="dark"?["#101b2b","#e7eef7","#9bc7f2"]:["#ffffff","#202b38","#174d82"];
+          if([visual.paper,visual.ink,visual.link].some((v,i)=>v!==expected[i])||!/^["']?Menlo\b/i.test(visual.font))failures.push(route+" original visual identity mismatch: "+JSON.stringify(visual));
           if(await button.getAttribute("aria-pressed")!=="true")failures.push(route+" theme toggle failed");
           await page.addScriptTag({content:axe});
           const violations=await page.evaluate(async()=> (await window.axe.run(document,{runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}})).violations.filter(v=>["serious","critical"].includes(v.impact)).map(v=>v.id+": "+v.nodes.map(n=>n.target.join(" ")).join("; ")));
