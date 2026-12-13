@@ -6,6 +6,13 @@ title-block-style: none
 
 # Software
 
+<p class="editorial-lead">R software for statistical inference and model updating, with documented assumptions and reproducible examples.</p>
+
+| Package | Purpose | Version and access |
+|---|---|---|
+| [bambaganaCI](#bambaganaci) | Classical statistical inference | [0.3.8 · GitHub release](https://github.com/sdbambil1/bambaganaCI/releases/tag/v0.3.8) |
+| [ridgeShift](#ridge-package) | Regularized regression under distribution shift | 0.4.2 · Research source |
+
 ## bambaganaCI {#bambaganaci}
 
 **Authors:** Silas Bambil, Yasmeen Babagana, and Shudeshna Nandy.

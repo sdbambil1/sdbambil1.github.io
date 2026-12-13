@@ -6,6 +6,16 @@ title-block-style: none
 
 # Research
 
+<p class="editorial-lead">How should predictive and tail-risk models be evaluated when the assumptions used to develop them no longer hold?</p>
+
+## Research index
+
+| Research question | Work in progress |
+|---|---|
+| Updating a credit-risk model with limited target data | [Model updating](#distribution-shift) |
+| Consequences of selecting a different fitted predictor | [Selection regret](#selection-regret) |
+| Locating disagreements in fitted tail-loss distributions | [Fire-loss diagnostics](#fire-loss) |
+
 <div id="manuscripts-in-preparation" class="section level2">
 
 ## Manuscripts in preparation

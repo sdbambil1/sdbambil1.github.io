@@ -19,3 +19,6 @@ The second validation completed the Astro build and browser checks. Quarto passe
 
 ## Personal photograph policy
 Both website implementations must use a text-only academic identity and homepage. Do not render, reference or distribute the author's portrait in generated website output or metadata. Preserve the original source photograph and unrelated story illustrations; validate that the portrait is absent from the built sites.
+
+## Reference-driven editorial revision
+The public Unvibe example uses a distinctive hierarchy, specific content, flat color, zero ornamental cards, and practical tools. For this academic site, apply those principles as a text-only editorial masthead, high-contrast forest-green/paper palette, purpose-led introductory statements, linked research index, version/access software table, direct contact actions, and existing story filters. Retain Latin Modern, original story content, and academic restraint. Do not imitate commercial content or fabricate quantitative claims. The dark-mode correction explicitly controls listing-card and code-token contrast. These changes need validation before production publication.
