@@ -1,19 +1,31 @@
 ---
 title: "Software – Silas Bambil"
-description: "Research software for logistic model updating and evaluation under distribution shift."
+description: "R software for classical statistical inference and regularized regression model updating under distribution shift."
 title-block-style: none
 ---
 
 # Software
 
-## shiftadapt {#shiftadapt}
+## bambaganaCI {#bambaganaci}
 
-**Authors:** Silas Bambil and Shudeshna Nandy.
+**Authors:** Silas Bambil, Yasmeen Babagana, and Shudeshna Nandy.
 
-*Research software under development; current source version 0.3.1.*
+*Public GitHub release: 0.3.8.*
 
-shiftadapt is an R research package for studying logistic prediction models under distribution shift. It supports comparisons between retaining an existing model, intercept-only recalibration, intercept-and-slope recalibration, and full logistic refitting. Its evaluation tools consider predictive performance, calibration, discrimination, and validation-guided intervention selection.
+bambaganaCI provides a readable R interface to 40 established statistical methods, including descriptive statistics, confidence intervals, hypothesis tests, measures of association, linear-model inference, analysis of variance, and model-based power calculations. It is designed for students, educators, and researchers who want to use classical statistical methods without obscuring their assumptions or limitations.
 
-The package is intended for methodological research, simulation, education, and model-risk analysis. It is not a production credit-scoring or automated lending-decision system.
+The package introduces no new estimators. Methods are available through a task-based interface and directly as individual R functions.
 
-The source is privately maintained. Earlier methodological and software validation records do not establish that the current version has completed release qualification. Public availability and release status will be updated after verification.
+[Source and documentation](https://github.com/sdbambil1/bambaganaCI) · [Release v0.3.8](https://github.com/sdbambil1/bambaganaCI/releases/tag/v0.3.8) · [Installation and examples](bambaganaci.html)
+
+## ridgeShift {#ridge-package}
+
+**Authors:** Silas Bambil, Shudeshna Nandy, and Yasmeen Babagana.
+
+*Research software; source version 0.4.2.*
+
+ridgeShift provides methods for updating regularized regression models when labeled observations from the target population are limited. The package compares candidate predictors under different allocations of target observations to estimation and validation, with tools for predictive-risk assessment, selection uncertainty, allocation sensitivity, and reproducible evaluation.
+
+It supports Gaussian ridge and binary logistic ridge updating, with optional LASSO and Elastic Net estimation. Additional tools support restricted source-model information and sequential model maintenance.
+
+The package is maintained in a private research repository. Public distribution and CRAN availability are not established.

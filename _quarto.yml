@@ -21,7 +21,8 @@
       "research.qmd",
       "software.qmd",
       "stories.qmd",
-      "stories/*.qmd"
+      "stories/*.qmd",
+      "bambaganaci.qmd"
     ]
   },
   "website": {
