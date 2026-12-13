@@ -187,6 +187,25 @@
   function groupStoryArchive() {
     const grid = document.querySelector(".quarto-listing-container-grid .list.grid");
     if (!grid || !location.pathname.endsWith("stories.html")) return;
+    // Keep the native Quarto category widget and its event handlers, but move it
+    // from the empty margin column into the reading order before the listing.
+    const sidebar = document.querySelector("#quarto-margin-sidebar");
+    const listing = document.querySelector("#listing-listing");
+    if (sidebar?.querySelector(".quarto-listing-category") && listing) {
+      sidebar.classList.add("story-subjects");
+      listing.before(sidebar);
+      const choices = [...sidebar.querySelectorAll(".quarto-listing-category .category")];
+      for (const choice of choices) {
+        choice.setAttribute("role", "button");
+        choice.tabIndex = 0;
+        choice.addEventListener("keydown", event => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            choice.click();
+          }
+        });
+      }
+    }
     const search = document.querySelector("#listing-listing .quarto-listing-filter input");
     if (search) { search.placeholder = "Search stories"; search.setAttribute("aria-label", "Search stories"); }
     let previousYear = "";

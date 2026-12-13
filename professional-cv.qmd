@@ -4,6 +4,8 @@ description: "Professional experience in financial-risk analysis, statistical re
 title-block-style: none
 ---
 
+# Professional
+
 <div id="professional-experience" class="section level2">
 
 ## Professional experience

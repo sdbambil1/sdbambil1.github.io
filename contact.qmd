@@ -4,4 +4,6 @@ description: "Research, statistical software, and professional correspondence."
 title-block-style: none
 ---
 
+# Contact
+
 Contact details and academic profiles are available above.

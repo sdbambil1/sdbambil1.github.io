@@ -4,6 +4,8 @@ description: "Academic and professional CVs of Silas Bambil."
 title-block-style: none
 ---
 
+# Curriculum vitae
+
 <div id="academic-cv" class="section level2">
 
 ## Academic CV

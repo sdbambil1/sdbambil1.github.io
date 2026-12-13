@@ -13,3 +13,6 @@ Astro is the provisional independent implementation. A build-time Pandoc adapter
 
 ## Acceptance
 Before merging: render Quarto; verify hardening and static validation; update stale validator assertions to reflect page routing; build independent site with lockfile and deterministic content import; validate all 19 story URLs and exact CV bytes; test links, hashes, keyboard navigation, contrast, mobile widths and both appearance modes; compare actual performance and maintainability; confirm all public software references meet the current policy. Preserve the existing publishing workflow and main branch until review.
+
+## Rendered review
+The second validation completed the Astro build and browser checks. Quarto passed the static build but preview navigation was observed opening a separate tab because of automatic external-link handling. First-round screenshots also exposed an extra generated footer and displaced archive category sidebar. The corrective review disables that link transformation, retains one footer, moves the archive category widget into reading order, restores explicit page headings and preserves story photograph aspect ratios. These latest changes require fresh validation.

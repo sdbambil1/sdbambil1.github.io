@@ -4,6 +4,8 @@ description: "Credit-risk model updating, selection regret, and extreme-loss dia
 title-block-style: none
 ---
 
+# Research
+
 <div id="manuscripts-in-preparation" class="section level2">
 
 ## Manuscripts in preparation

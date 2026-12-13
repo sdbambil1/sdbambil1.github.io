@@ -31,9 +31,7 @@
     "description": "Silas Bambil is an emerging researcher in statistics, quantitative finance, and risk management.",
     "favicon": "assets/favicon.svg",
     "navbar": false,
-    "page-footer": {
-      "left": "Silas Bambil"
-    },
+    "page-footer": false,
     "search": false,
     "site-url": "https://sdbambil1.github.io",
     "open-graph": true
@@ -52,7 +50,7 @@
       "include-in-header": "site-head.html",
       "toc": false,
       "lang": "en",
-      "link-external-newwindow": true,
+      "link-external-newwindow": false,
       "anchor-sections": true,
       "smooth-scroll": true,
       "fontsize": "16px",

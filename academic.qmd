@@ -4,6 +4,8 @@ description: "Education, academic appointments, teaching, research methodology, 
 title-block-style: none
 ---
 
+# Academic
+
 <div id="education" class="section level2">
 
 ## Education

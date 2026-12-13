@@ -22,6 +22,11 @@ try{
       const response=await page.goto(origin+"/"+route,{waitUntil:"domcontentloaded"});
       if(response?.status()!==200){failures.push(route+" HTTP "+response?.status());continue;}
       await page.evaluate(()=>document.fonts.ready);
+      if(route==="stories.html"){
+        const navTop=await page.getByRole("navigation",{name:"Main navigation"}).evaluate(el=>el.getBoundingClientRect().top);
+        if(navTop>300)failures.push(width+"px archive: navigation pushed down to "+navTop);
+      }
+      if(kind==="quarto" && await page.locator(".nav-footer:visible").count())failures.push(route+" duplicate Quarto footer");
       const overflow=await page.evaluate(()=>Math.max(document.body.scrollWidth,document.documentElement.scrollWidth)-innerWidth);
       if(overflow>2)failures.push(width+"px "+route+" overflow "+overflow);
       if([375,1280].includes(width)){

@@ -4,6 +4,8 @@ description: "Research presentations and academic conference participation."
 title-block-style: none
 ---
 
+# Conferences
+
 <div id="research-presentations" class="section level2">
 
 ## Research presentations

@@ -4,6 +4,8 @@ description: "Applied quantitative projects in credit-risk modeling, insurance r
 title-block-style: none
 ---
 
+# Projects
+
 Project information is organized by subject:
 
 - [Credit-risk and fire-loss research](./research.html)
