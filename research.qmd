@@ -1,6 +1,6 @@
 ---
 title: "Research – Silas Bambil"
-description: "Credit-risk model updating, selection regret, extreme-loss diagnostics, and ridge regression."
+description: "Credit-risk model updating, selection regret, and extreme-loss diagnostics."
 title-block-style: none
 ---
 
@@ -53,30 +53,6 @@ Established stop-loss identities and an Expected Shortfall decomposition connect
 Simulation studies and an application to structure-fire damage records from the 2016–2025 National Fire Incident Reporting System releases examine sparse tail observations, influential incidents, and the distinction between discrepancy detection and localization.
 
 [Applied analysis](./projects.html#nfirs-analysis) · [Conference presentation](./conferences.html#research-presentations)
-
-</div>
-
-</div>
-
-<div id="completed-unpublished-manuscript" class="section level2">
-
-## Completed unpublished manuscript
-
-<div id="ridgeshift-research" class="section level3">
-
-### ridgeShift: Model Updating, Selection and Target-Sample Allocation in R
-
-**Silas Bambil, Shudeshna Nandy, and Yasmeen Babagana**
-
-*Completed manuscript, 2026. Not submitted for publication.*
-
-When a regression model is transferred to another population, a limited target sample must support both candidate estimation and model selection. Allocating additional observations to estimation may improve candidate predictors while reducing the information available for selecting among them.
-
-The study examines this allocation problem within ridge-regression model updating. Its framework distinguishes candidate construction from candidate selection and characterizes their contributions to predictive risk through allocation and selection-regret decompositions. In the Ames Housing application, the target-only candidate has the lowest held-out RMSE, whereas pooled ridge has the lowest MAE.
-
-Numerical verification, computational benchmarking, controlled simulations, and an empirical application to Beijing PM2.5 data support the investigation.
-
-[Associated statistical software](./software.html#ridge-package) · [Public repository](https://github.com/sdbambil1/ridgeShift)
 
 </div>
 

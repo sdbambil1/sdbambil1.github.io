@@ -1,0 +1,32 @@
+---
+import { readFileSync } from "node:fs";
+import { marked } from "marked";
+import portrait from "../../../assets/silas-bambil-portrait.jpeg";
+import "../../../redesign/prototype.css";
+const source = readFileSync(new URL("../../../index.qmd", import.meta.url), "utf8");
+const body = source.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "").replace(/ \{#[\w-]+\}(?=\r?$)/gm, "");
+const content = marked.parse(body);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Silas Bambil — Editorial prototype</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header>
+      <p class="identity">Silas Bambil</p>
+      <p class="affiliation">Graduate Student in Mathematics (Statistics) · Georgia State University</p>
+      <p class="profiles"><a href="https://github.com/sdbambil1">GitHub</a> · <a href="https://orcid.org/0009-0002-5110-8102">ORCID</a> · <a href="mailto:sdbambil98@gmail.com">Email</a></p>
+    </header>
+    <main id="main">
+      <p class="notice">Development preview — homepage only. Other pages are not built in this prototype.</p>
+      <img class="portrait" src={portrait.src} alt="Silas Bambil" width={portrait.width} height={portrait.height} />
+      <article set:html={content} />
+    </main>
+    <footer>Silas Bambil</footer>
+  </body>
+</html>

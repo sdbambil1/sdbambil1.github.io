@@ -4,114 +4,14 @@ description: "Research in credit-risk model updating, tail-risk measurement, and
 title-block-style: none
 ---
 
-<div id="panel-home" class="academic-panel" data-panel="home">
+# Akwaaba. {#about}
 
-<div id="about" class="section level1">
+I am a graduate student in Mathematics (Statistics) at [Georgia State University](https://www.gsu.edu/), where I previously completed an MS in Quantitative Risk Analysis and Management. I received my BSc in Actuarial Science from [Kwame Nkrumah University of Science and Technology](https://www.knust.edu.gh/) in Ghana.
 
-# About
+I am interested in how statistical models behave when the populations to which they are applied change, particularly when recent labeled observations are limited. My research focuses on predictive model updating, credit risk, extreme-value theory, and the measurement of insurance losses.
 
-**Akwaaba.**
+Beyond research, I write personal essays about Ghana, education, faith, relationships, and the experiences that shape how I see the world. I share these in [Stories](stories.html).
 
-I am an emerging researcher in statistics, quantitative finance, and risk management. I am pursuing an MS in Mathematics (Statistics) at [Georgia State University](https://www.gsu.edu/), after completing an MS in Quantitative Risk Analysis and Management there and a BSc in Actuarial Science at [Kwame Nkrumah University of Science and Technology](https://www.knust.edu.gh/) in Ghana.
+## Get in touch {#contact}
 
-My work asks how predictive models should be updated and evaluated when populations change and recent labeled data are limited. My interests include statistical methodology, predictive model updating, distribution shift, credit risk, extreme-value theory, insurance loss modeling, and statistical computing.
-
-I also write personal essays about Ghana, education, faith, relationships, and the experiences that shape how I see the world. The [Stories](stories.html) collection offers that more personal voice.
-
-<div id="contact" class="section level2">
-
-## Contact
-
-For academic, research, or professional correspondence, please use the contact links above.
-
-</div>
-
-</div>
-
-</div>
-
-<div id="panel-research" class="academic-panel" data-panel="research">
-
-<div id="research" class="section level2">
-
-## Research
-
-My research studies prediction and risk measurement when models face changing populations and limited new information. Current manuscript summaries, research status, and methodological contributions are maintained on the [Research page](research.html).
-
-</div>
-
-</div>
-
-<div id="panel-software" class="academic-panel" data-panel="software">
-
-<div id="statistical-software" class="section level2">
-
-## Statistical software
-
-**ridgeShift 0.4.2** is the sole software package featured on this site. It addresses model updating and validation allocation under distribution shift; see the [software description](software.html) for verified capabilities and local release status.
-
-</div>
-
-</div>
-
-<div id="panel-academic" class="academic-panel" data-panel="academic">
-
-<div id="academic-profile" class="section level2">
-
-## Academic profile
-
-Graduate study in Statistics at Georgia State University, following an MS in Quantitative Risk Analysis and Management and a BSc in Actuarial Science from KNUST. Current appointments, teaching, awards, and competencies are maintained on the [Academic page](academic.html).
-
-</div>
-
-</div>
-
-<div id="panel-professional" class="academic-panel" data-panel="professional">
-
-<div id="professional-experience" class="section level2">
-
-## Professional experience
-
-My experience includes quantitative finance and public-sector statistical research, including my role as **Senior Researcher at Ghana Statistical Service**. See the [Professional page](professional-cv.html) for roles, dates, and competencies.
-
-</div>
-
-</div>
-
-<div id="panel-conferences" class="academic-panel" data-panel="conferences">
-
-<div id="conference-record" class="section level2">
-
-## Conference record
-
-I presented *Beyond Quantile Agreement: Decomposing Expected Shortfall Discrepancies in Fire-Loss Models* as a research poster at Georgia State University’s fifth annual Graduate Conference for Research, Scholarship, and Creative Activity on November 18, 2026. See the [conference record](conferences.html).
-
-</div>
-
-</div>
-
-<div id="panel-cv" class="academic-panel" data-panel="cv">
-
-<div id="curriculum-vitae" class="section level2">
-
-## Curriculum vitae
-
-[Academic CV (PDF)](files/Silas_Bambil_PhD_CV.pdf) · [Professional CV (PDF)](files/Silas_Bambil_Professional_CV.pdf)
-
-Both downloadable documents are preserved as supplied. See the [CV page](cv.html) for context.
-
-</div>
-
-</div>
-
-<div id="panel-stories" class="academic-panel" data-panel="stories">
-
-<div id="stories" class="section level2">
-
-## Stories
-
-Personal essays, open letters, and reflections on Ghana, education, faith, relationships, and change. [Browse the stories](stories.html).
-
-</div>
-
-</div>
+I welcome correspondence about research, academic collaboration, and professional opportunities. Please contact me by email or through the academic profiles above.

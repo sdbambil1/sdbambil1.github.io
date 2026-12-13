@@ -5,12 +5,11 @@
   const key = "academic-website-theme";
   const buttons = [...document.querySelectorAll("[data-mode]")];
   const tabs = [...document.querySelectorAll(".academic-tab[data-tab]")];
-  const panels = [...document.querySelectorAll("[data-panel]")];
-  const valid = new Set(["home", "research", "software", "academic", "professional", "conferences", "stories", "cv"]);
   const routeBase = location.pathname.includes("/stories/") ? "../" : "./";
 
+  const routes = {"home":"index.html","research":"research.html","software":"software.html","academic":"academic.html","professional":"professional-cv.html","conferences":"conferences.html","stories":"stories.html","cv":"cv.html"};
   tabs.forEach(tab => {
-    tab.href = `${routeBase}index.html#${tab.dataset.tab}`;
+    tab.href = routeBase + routes[tab.dataset.tab];
   });
   const cvLink = document.querySelector('.academic-contact-icon[aria-label="Curriculum Vitae"]');
   if (cvLink) cvLink.href = `${routeBase}cv.html`;
@@ -31,47 +30,28 @@
   applyTheme(preferred || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
   buttons.forEach(button => button.addEventListener("click", () => applyTheme(button.dataset.mode, true)));
 
-  function selectPanel(id, scroll = false) {
-    if (!valid.has(id)) id = "home";
-    panels.forEach(panel => {
-      const active = panel.dataset.panel === id;
-      panel.hidden = !active;
-      panel.setAttribute("aria-hidden", String(!active));
-    });
-    tabs.forEach(tab => {
-      const active = tab.dataset.tab === id;
-      tab.classList.toggle("is-active", active);
-      if (active) tab.setAttribute("aria-current", "page");
-      else tab.removeAttribute("aria-current");
-    });
-    if (scroll) window.scrollTo({ top: 0, behavior: "auto" });
+  // Preserve legacy homepage fragment links without duplicating content.
+  const current = location.pathname.split("/").pop() || "index.html";
+  const activePage = location.pathname.includes("/stories/") ? "stories" :
+    Object.keys(routes).find(id => routes[id] === current);
+  tabs.forEach(tab => {
+    const active = tab.dataset.tab === activePage;
+    tab.classList.toggle("is-active", active);
+    if (active) tab.setAttribute("aria-current", "page");
+    else tab.removeAttribute("aria-current");
+  });
+  if (current === "index.html") {
+    const aliases = {"statistical-software":"software","academic-profile":"academic","professional-experience":"professional","conference-record":"conferences","curriculum-vitae":"cv"};
+    const redirectLegacy = () => {
+      const raw = location.hash.slice(1);
+      const id = aliases[raw] || raw;
+      if (id !== "home" && Object.prototype.hasOwnProperty.call(routes, id)) {
+        location.replace(routeBase + routes[id]);
+      }
+    };
+    redirectLegacy();
+    addEventListener("hashchange", redirectLegacy);
   }
-
-  function syncPanel() {
-    const id = decodeURIComponent(location.hash.slice(1));
-    if (panels.length) selectPanel(valid.has(id) ? id : "home");
-    else {
-      const current = location.pathname.split("/").pop() || "index.html";
-      const map = { "index.html": "home", "research.html": "research", "software.html": "software", "academic.html": "academic", "professional-cv.html": "professional", "conferences.html": "conferences", "stories.html": "stories", "cv.html": "cv" };
-      tabs.forEach(tab => {
-        const active = tab.dataset.tab === map[current];
-        tab.classList.toggle("is-active", active);
-        if (active) tab.setAttribute("aria-current", "page");
-        else tab.removeAttribute("aria-current");
-      });
-    }
-  }
-
-  tabs.forEach(tab => tab.addEventListener("click", event => {
-    if (!panels.length || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    const id = tab.dataset.tab;
-    if (location.hash !== `#${id}`) history.pushState(null, "", `#${id}`);
-    selectPanel(id, true);
-  }));
-  addEventListener("hashchange", syncPanel);
-  addEventListener("popstate", syncPanel);
-  syncPanel();
 
   // Keep the editorial tools derived from the same Quarto listing as the archive.
   function addStoryTools() {

@@ -1,33 +1,19 @@
 ---
 title: "Software – Silas Bambil"
-description: "Statistical software in R for predictive model updating, risk evaluation, and inference."
+description: "Research software for logistic model updating and evaluation under distribution shift."
 title-block-style: none
 ---
 
-<div id="ridge-package" class="section level2">
+# Software
 
-## ridgeShift
+## shiftadapt {#shiftadapt}
 
-**Version:** 0.4.2
+**Authors:** Silas Bambil and Shudeshna Nandy.
 
-**Authors:** Silas Bambil, Shudeshna Nandy, and Yasmeen Babagana.
+*Research software under development; current source version 0.3.1.*
 
-**Status:** Frozen 0.4.2 release; privately maintained and locally qualified, with the public repository available for source and documentation access. It has not been submitted to CRAN.
+shiftadapt is an R research package for studying logistic prediction models under distribution shift. It supports comparisons between retaining an existing model, intercept-only recalibration, intercept-and-slope recalibration, and full logistic refitting. Its evaluation tools consider predictive performance, calibration, discrimination, and validation-guided intervention selection.
 
-ridgeShift is an R framework for updating predictive regression models when the target population has shifted and only a limited number of recent labeled observations are available. It supports five candidate strategies for Gaussian linear ridge updating, logistic ridge updating, and optional fixed-penalty LASSO or Elastic Net for cross-sectional updates through `glmnet`.
+The package is intended for methodological research, simulation, education, and model-risk analysis. It is not a production credit-scoring or automated lending-decision system.
 
-<div id="principal-functions" class="section level3">
-
-### Principal functions
-
-The central design problem is how to divide recent labeled observations between adapting candidate models and validating them for selection. The package supports ordinary, explicit, chronological, and grouped validation; allocation registries and sensitivity analysis; paired validation-loss covariance and predictive-risk comparisons; and target-risk evaluation under supplied linear-model parameters.
-
-Additional components assess selection stability, predictor and outcome diagnostics, extrapolation and dependence, and sequential model maintenance with information dates, delayed responses, and model lineage. Binary updating and maintenance include calibration and discrimination summaries; source-model tools support restricted source information and prediction-only updates. Reports and audit utilities organize reproducible workflows. Public functions include `rs_update()`, `rs_sensitivity()`, `rs_validation()`, `rs_uncertainty()`, `rs_stability()`, `rs_source_model()`, `rs_source_path()`, `rs_shift()`, `rs_maintain()`, `rs_target_risk()`, `rs_compare_risk()`, `rs_allocation_registry()`, `rs_report()`, `rs_read_data()`, `rs_validate_data()`, and `rs_audit()`.
-
-The frozen 0.4.2 archive is locally qualified and its recorded installation was functionally verified. Its qualification record reports no errors or warnings and one NOTE. It has not been submitted to CRAN or otherwise approved for public distribution.
-
-[Associated manuscript](./research.html#ridgeshift-research) · [Public repository](https://github.com/sdbambil1/ridgeShift)
-
-</div>
-
-</div>
+The source is privately maintained. Earlier methodological and software validation records do not establish that the current version has completed release qualification. Public availability and release status will be updated after verification.
