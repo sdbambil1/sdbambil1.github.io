@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 
-const project = fileURLToPath(new URL("../../", import.meta.url));
+const project = fileURLToPath(new URL("../", import.meta.url));
 const canonical = join(project, "..");
 const out = join(project, "src", "generated");
 const publicDir = join(project, "public");

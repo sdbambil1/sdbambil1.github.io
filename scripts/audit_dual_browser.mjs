@@ -41,8 +41,11 @@ try{
     await page.goto(origin+"/index.html#software");
     await page.waitForURL("**/software.html",{timeout:5000}).catch(()=>failures.push("Legacy #software route failed"));
     await page.goto(origin+"/index.html");
-    await page.getByRole("navigation",{name:"Main navigation"}).getByRole("link",{name:"Research",exact:true}).click();
-    await page.waitForURL("**/research.html",{timeout:5000}).catch(()=>failures.push("Direct research navigation failed"));
+    const researchLink=page.getByRole("navigation",{name:"Main navigation"}).getByRole("link",{name:"Research",exact:true});
+    const destination=await researchLink.getAttribute("href");
+    const target=await researchLink.getAttribute("target");
+    await researchLink.click();
+    await page.waitForURL(url=>url.pathname==="/research.html",{timeout:5000}).catch(()=>failures.push("Direct research navigation failed: href="+destination+" target="+target+" actual="+page.url()+" tabs="+ctx.pages().map(p=>p.url()).join(",")));
     await ctx.close();
   }
   if(failures.length){console.error(failures.join("\n"));process.exitCode=1;}else console.log("PASS: responsive layout, theme controls, legacy navigation and serious/critical axe checks.");

@@ -10,6 +10,7 @@
   const routes = {"home":"index.html","research":"research.html","software":"software.html","academic":"academic.html","professional":"professional-cv.html","conferences":"conferences.html","stories":"stories.html","cv":"cv.html"};
   tabs.forEach(tab => {
     tab.href = routeBase + routes[tab.dataset.tab];
+    tab.target = "_self";
   });
   const cvLink = document.querySelector('.academic-contact-icon[aria-label="Curriculum Vitae"]');
   if (cvLink) cvLink.href = `${routeBase}cv.html`;

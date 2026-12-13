@@ -53,3 +53,11 @@ jobs:
             redesign-audit/
             prototype/package-lock.json
           if-no-files-found: warn
+      - name: Preserve built preview for local inspection
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rendered-${{ matrix.candidate }}-preview
+          path: ${{ matrix.candidate == 'quarto' && '_site/' || 'prototype/dist/' }}
+          if-no-files-found: error
+          retention-days: 7
