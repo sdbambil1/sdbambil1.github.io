@@ -1,0 +1,55 @@
+name: Validate independent and Quarto previews
+on:
+  push:
+    branches: [redesign/editorial-dual-site]
+permissions:
+  contents: read
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        candidate: [quarto, astro]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b
+        with:
+          version: 1.7.33
+      - name: Confirm preserved evidence
+        run: git diff --exit-code 1544fb1396f4b732299b93c3e36ad703e28686bf -- stories files assets _cv-source public .github/workflows/publish.yml
+      - name: Install prototype dependencies and browser
+        working-directory: prototype
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Render Quarto
+        if: matrix.candidate == 'quarto'
+        run: |
+          quarto render
+          python3 scripts/harden_site.py
+          python3 scripts/validate_site.py
+          python3 scripts/validate_dual.py _site quarto
+      - name: Build Astro
+        if: matrix.candidate == 'astro'
+        working-directory: prototype
+        run: |
+          npm run build
+          python3 ../scripts/validate_dual.py dist astro
+      - name: Browser validation
+        run: |
+          if [ "${{ matrix.candidate }}" = quarto ]; then out=_site; else out=prototype/dist; fi
+          node scripts/audit_dual_browser.mjs "$out" "${{ matrix.candidate }}"
+      - name: Preserve screenshots and dependency resolution
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: redesign-${{ matrix.candidate }}-audit
+          path: |
+            redesign-audit/
+            prototype/package-lock.json
+          if-no-files-found: warn

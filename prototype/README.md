@@ -1,5 +1,7 @@
-# Independent Astro homepage prototype
+# Independent Astro implementation
 
-This deliberately incomplete, non-deployed vertical slice reads the canonical root index.qmd at build time and imports existing portrait and fonts. No duplicate biography is stored here. It is not yet a substitute for the Quarto website.
+This non-deployed static implementation uses its own layout, stylesheet, navigation, theme controls and story archive. At build time the content adapter reads the original Quarto source files, using the Pandoc executable bundled with Quarto to preserve scholarly Markdown, figures, metadata and mathematical notation. No second biography or story text is maintained.
 
-From this directory, install dependencies and run npm run dev. Dependency installation and build have not been performed; review compatibility and commit an appropriate lockfile before qualification. The story link is not yet implemented in this slice. Do not publish the prototype until the complete page inventory, protected CVs, routes, accessibility, and metadata have been verified.
+Requirements: Node 22 and Quarto (for Pandoc conversion). From prototype/: npm install, npm run build, npm run preview. The preview is deliberately marked noindex. Generated content, public copies of approved assets and dist are ignored. Do not deploy this candidate or remove preview restrictions until both sites have passed verification and the user selects a permanent implementation.
+
+The CI dependency resolution is provisional until a reviewed lockfile is committed. The build includes all public source pages and the 19 canonical stories, subject to verification.

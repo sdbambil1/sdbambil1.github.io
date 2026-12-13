@@ -6,6 +6,8 @@ title-block-style: none
 
 # Akwaaba. {#about}
 
+<img class="home-portrait" src="assets/silas-bambil-portrait.jpeg" alt="Silas Bambil" width="210" />
+
 I am a graduate student in Mathematics (Statistics) at [Georgia State University](https://www.gsu.edu/), where I previously completed an MS in Quantitative Risk Analysis and Management. I received my BSc in Actuarial Science from [Kwame Nkrumah University of Science and Technology](https://www.knust.edu.gh/) in Ghana.
 
 I am interested in how statistical models behave when the populations to which they are applied change, particularly when recent labeled observations are limited. My research focuses on predictive model updating, credit risk, extreme-value theory, and the measurement of insurance losses.

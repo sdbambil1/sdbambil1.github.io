@@ -33,6 +33,7 @@
   // Preserve legacy homepage fragment links without duplicating content.
   const current = location.pathname.split("/").pop() || "index.html";
   const activePage = location.pathname.includes("/stories/") ? "stories" :
+    current === "bambaganaci.html" ? "software" :
     Object.keys(routes).find(id => routes[id] === current);
   tabs.forEach(tab => {
     const active = tab.dataset.tab === activePage;

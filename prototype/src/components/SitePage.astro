@@ -1,0 +1,91 @@
+---
+import "../../../redesign/prototype.css";
+const { page, stories } = Astro.props;
+const isStory = page.slug.startsWith("stories/");
+const isArchive = page.slug === "stories";
+const nav = [["Home","index"],["Research","research"],["Software","software"],["Academic","academic"],["Professional","professional-cv"],["Conferences","conferences"],["Stories","stories"],["CV","cv"]];
+const current = isStory ? "stories" : page.slug==="bambaganaci" ? "software" : page.slug;
+const pos = stories.findIndex(s=>s.slug===page.slug);
+const previous = pos>0 ? stories[pos-1] : null;
+const next = pos>=0 && pos<stories.length-1 ? stories[pos+1] : null;
+const title = page.title.replace(/ [–—] Silas Bambil$/, "");
+const hasHeading = /<h1\b/i.test(page.html);
+const categories = [...new Set(stories.flatMap(s=>s.categories))].sort();
+const time = isStory ? Math.max(1,Math.ceil(page.html.replace(/<[^>]*>/g," ").split(/\s+/).filter(Boolean).length/220)) : 0;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={page.description} />
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="icon" href="/assets/favicon.svg" />
+  <title>{page.slug==="index" ? "Silas Bambil" : title+" — Silas Bambil"}</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <p class="identity"><a href="/index.html">Silas Bambil</a></p>
+    <p class="affiliation">Graduate Student in Mathematics (Statistics) · Georgia State University</p>
+    <p class="profiles"><a href="https://github.com/sdbambil1">GitHub</a> · <a href="https://orcid.org/0009-0002-5110-8102">ORCID</a> · <a href="mailto:sdbambil98@gmail.com">Email</a> · <a href="tel:+14044687274">Telephone</a></p>
+    <nav aria-label="Main navigation">
+      {nav.map(([label,slug])=><a href={"/"+slug+".html"} aria-current={current===slug?"page":undefined}>{label}</a>)}
+    </nav>
+  </header>
+  <main id="main" class:list={[isStory&&"story-page",isArchive&&"archive-page"]}>
+    {!hasHeading && <h1>{title}</h1>}
+    {isStory && <p class="reading-time">{time} min read</p>}
+    <article set:html={page.html} />
+    {isArchive && <section aria-label="Story archive">
+      <div class="filters">
+        <label for="story-search">Search stories</label>
+        <input id="story-search" type="search" placeholder="Search by title or subject" />
+        <label for="story-category">Subject</label>
+        <select id="story-category"><option value="">All subjects</option>{categories.map(c=><option value={c}>{c}</option>)}</select>
+      </div>
+      <p id="story-count" role="status">{stories.length} stories</p>
+      <ol class="archive-list">
+        {stories.map(s=><li data-story data-search={(s.title+" "+s.description+" "+s.categories.join(" ")).toLowerCase()} data-category={s.categories.join("|")}><time datetime={s.date}>{new Date(s.date+"T00:00:00Z").toLocaleDateString("en",{year:"numeric",month:"long",timeZone:"UTC"})}</time><h2><a href={"/"+s.slug+".html"}>{s.title}</a></h2><p>{s.description}</p></li>)}
+      </ol>
+    </section>}
+    {isStory && <nav class="story-nav" aria-label="Adjacent stories">
+      {previous && <a href={"/"+previous.slug+".html"}>Previous: {previous.title}</a>}
+      {next && <a href={"/"+next.slug+".html"}>Next: {next.title}</a>}
+    </nav>}
+  </main>
+  <footer>
+    <span>Silas Bambil · <a href="mailto:sdbambil98@gmail.com">Academic correspondence</a></span>
+    <div aria-label="Website appearance" role="group"><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div>
+  </footer>
+  <script>
+    const root=document.documentElement;
+    const controls=Array.from(document.querySelectorAll<HTMLButtonElement>("button[data-theme]"));
+    const key="academic-website-theme";
+    const system=matchMedia("(prefers-color-scheme: dark)");
+    function apply(mode:string,save=false){
+      root.dataset.theme=mode;root.style.colorScheme=mode;
+      controls.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.theme===mode)));
+      if(save){try{localStorage.setItem(key,mode);}catch{}}
+    }
+    let saved:string|null=null;try{saved=localStorage.getItem(key);}catch{}
+    apply(saved==="light"||saved==="dark"?saved:system.matches?"dark":"light");
+    controls.forEach(b=>b.addEventListener("click",()=>apply(b.dataset.theme==="dark"?"dark":"light",true)));
+    if(location.pathname==="/"||location.pathname.endsWith("/index.html")){
+      const map:Record<string,string>={research:"research",software:"software",academic:"academic",professional:"professional-cv",conferences:"conferences",stories:"stories",cv:"cv","statistical-software":"software","academic-profile":"academic","professional-experience":"professional-cv","conference-record":"conferences","curriculum-vitae":"cv"};
+      function legacy(){const id=location.hash.slice(1);if(Object.hasOwn(map,id))location.replace("/"+map[id]+".html");}
+      legacy();addEventListener("hashchange",legacy);
+    }
+    const search=document.querySelector<HTMLInputElement>("#story-search");
+    const category=document.querySelector<HTMLSelectElement>("#story-category");
+    const count=document.querySelector("#story-count");
+    const entries=Array.from(document.querySelectorAll<HTMLElement>("[data-story]"));
+    function filter(){
+      let n=0;const query=search?.value.trim().toLowerCase()||"";const cat=category?.value||"";
+      entries.forEach(el=>{const show=(el.dataset.search||"").includes(query)&&(!cat||(el.dataset.category||"").split("|").includes(cat));el.hidden=!show;if(show)n++;});
+      if(count)count.textContent=n+" "+(n===1?"story":"stories");
+    }
+    search?.addEventListener("input",filter);category?.addEventListener("change",filter);
+  </script>
+</body>
+</html>

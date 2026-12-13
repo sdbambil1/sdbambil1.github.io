@@ -1,0 +1,9 @@
+---
+import SitePage from "../components/SitePage.astro";
+import content from "../generated/content.json";
+export function getStaticPaths() {
+  return content.pages.filter(p=>p.slug!=="index").map(page=>({params:{slug:page.slug},props:{page}}));
+}
+const { page } = Astro.props;
+---
+<SitePage page={page} stories={content.stories} />

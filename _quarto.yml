@@ -7,7 +7,8 @@
       "site.js",
       "files/Silas_Bambil_PhD_CV.pdf",
       "files/Silas_Bambil_Professional_CV.pdf",
-      "assets/fonts/"
+      "assets/fonts/",
+      "assets/silas-bambil-portrait.jpeg"
     ],
     "render": [
       "404.qmd",

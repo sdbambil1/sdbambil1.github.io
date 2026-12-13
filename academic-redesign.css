@@ -1188,3 +1188,6 @@ pre,code,kbd,samp{font-family:"Latin Modern Mono",monospace!important}
 @media(max-width:600px){
   :root{--type-name:26px;--type-h1:28px;--type-h2:22px;--type-h3:19px;--type-body:17px;--type-nav:15px;--type-meta:14px;--type-leading:1.65}
 }
+
+.home-portrait{float:right;width:min(24%,210px);height:auto;margin:0 0 1.25rem 2rem;border-radius:0}
+@media(max-width:600px){.home-portrait{float:none;width:140px;max-width:100%;display:block;margin:0 0 1rem}}

@@ -3,12 +3,17 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
+    "prepareContent": "node scripts/prepare-content.mjs",
+    "dev": "npm run prepareContent && astro dev",
+    "build": "npm run prepareContent && astro build",
+    "preview": "astro preview",
+    "audit": "node ../scripts/audit_dual_browser.mjs"
   },
   "dependencies": {
-    "astro": "^5.0.0",
-    "marked": "^15.0.0"
+    "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.51.0",
+    "axe-core": "^4.10.0"
   }
 }
