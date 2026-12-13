@@ -4,6 +4,10 @@ description: "Research in credit-risk model updating, tail-risk measurement, and
 title-block-style: none
 ---
 
+::: {.home-layout}
+
+::: {.home-biography}
+
 # Akwaaba. {#about}
 
 <p class="editorial-lead">I am interested in what happens when statistical models encounter a population different from the one in which they were developed.</p>
@@ -14,8 +18,24 @@ My research focuses on predictive model updating when recent labeled observation
 
 Beyond research, I write personal essays about Ghana, education, faith, relationships, and the experiences that shape how I see the world. I share these in [Stories](stories.html).
 
+:::
+
+::: {.home-contact}
+
 ## Get in touch {#contact}
 
-I welcome correspondence about research, academic collaboration, and professional opportunities. 
+I welcome correspondence about research, academic collaboration, and professional opportunities.
 
-[Email me](mailto:sdbambil98@gmail.com){.editorial-action} [GitHub](https://github.com/sdbambil1){.editorial-secondary} [ORCID](https://orcid.org/0009-0002-5110-8102){.editorial-secondary}
+[Email me](mailto:sdbambil98@gmail.com){.editorial-action}
+
+[GitHub profile](https://github.com/sdbambil1)
+
+[ORCID record](https://orcid.org/0009-0002-5110-8102)
+
+[Curriculum vitae](cv.html)
+
+[Georgia State University, Atlanta](https://www.google.com/maps/search/?api=1&query=Georgia%20State%20University%2C%20Atlanta%2C%20Georgia)
+
+:::
+
+:::

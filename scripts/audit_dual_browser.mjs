@@ -25,6 +25,24 @@ try{
       const response=await page.goto(origin+"/"+route,{waitUntil:"domcontentloaded"});
       if(response?.status()!==200){failures.push(route+" HTTP "+response?.status());continue;}
       await page.evaluate(()=>document.fonts.ready);
+      if(route==="index.html"){
+        const bio=page.locator(".home-biography"), contact=page.locator(".home-contact");
+        if(await bio.count()!==1||await contact.count()!==1)failures.push("Homepage section missing");
+        else{
+          const a=await bio.boundingBox(),b=await contact.boundingBox();
+          if(!a||!b||(width>760?b.x<=a.x:b.y<a.y+a.height-2))failures.push(width+" homepage column arrangement incorrect");
+        }
+      }
+      if(route==="bambaganaci.html"){
+        const query=page.locator("#method-query"),rows=page.locator("[data-method-row]");
+        if(await rows.count()!==40)failures.push("Released method inventory mismatch");
+        await query.fill("ols_coef_ci");
+        if(await rows.filter({visible:true}).count()!==1)failures.push("Method search failed");
+        await query.fill("zz-no-method");
+        if(await rows.filter({visible:true}).count()!==0)failures.push("Empty method search failed");
+        await query.fill("");
+        if(await rows.filter({visible:true}).count()!==40)failures.push("Method search reset failed");
+      }
       if(route==="stories.html"){
         const navTop=await page.getByRole("navigation",{name:"Main navigation"}).evaluate(el=>el.getBoundingClientRect().top);
         if(navTop>300)failures.push(width+"px archive: navigation pushed down to "+navTop);

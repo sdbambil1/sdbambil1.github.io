@@ -240,4 +240,27 @@
 
   addStoryTools();
   groupStoryArchive();
+
+  const methodFilter = document.querySelector(".method-filter");
+  const methodQuery = document.querySelector("#method-query");
+  const methodCount = document.querySelector("#method-count");
+  if (methodFilter && methodQuery && methodCount) {
+    const groups = [...document.querySelectorAll(".method-group")];
+    const rows = [...document.querySelectorAll("[data-method-row]")];
+    methodFilter.hidden = false;
+    function filterMethods() {
+      const query = methodQuery.value.trim().toLowerCase();
+      let count = 0;
+      for (const row of rows) {
+        const searchable = (row.textContent + " " + row.getAttribute("data-category")).toLowerCase();
+        row.hidden = !searchable.includes(query);
+        if (!row.hidden) count++;
+      }
+      for (const group of groups) group.hidden = !group.querySelector("[data-method-row]:not([hidden])");
+      methodCount.textContent = count + (count === 1 ? " method" : " methods");
+    }
+    methodQuery.addEventListener("input", filterMethods);
+    filterMethods();
+  }
+
 })();

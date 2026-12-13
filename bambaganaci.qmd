@@ -1,9 +1,9 @@
 ---
-title: "bambaganaCI — Methods and Examples"
-description: "Installation and examples for classical statistical inference with bambaganaCI."
+title: "bambaganaCI — Statistical Methods"
+description: "Complete method directory, installation and checked-data workflow for bambaganaCI 0.3.8."
 ---
 
-# bambaganaCI: methods and examples
+# bambaganaCI: statistical methods
 
 [Back to Software](software.html#bambaganaci)
 
@@ -26,21 +26,126 @@ install.packages(
 library(bambaganaCI)
 ```
 
-## Example: paired mean difference
+## Method directory {#method-directory}
 
-R's built-in `sleep` dataset contains observations on two treatments applied to the same ten patients. Match records by patient ID before comparing treatments.
+Explore all 40 statistical methods in the released package by name, purpose, or category. The full directory is available without JavaScript; the search narrows the displayed methods when enabled.
+
+<div class="method-filter" hidden>
+<label for="method-query">Find a statistical method</label>
+<input type="search" id="method-query" placeholder="e.g. paired, variance, regression" autocomplete="off" />
+<p id="method-count" role="status">40 methods</p>
+</div>
+
+<div class="method-group">
+<h3>Descriptive statistics</h3>
+<table class="method-table">
+<thead><tr><th scope="col">R function</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr data-method-row data-category="Descriptive statistics"><td><code>describe_numeric()</code></td><td>Summarise numerical observations</td></tr>
+<tr data-method-row data-category="Descriptive statistics"><td><code>mean_se()</code></td><td>Calculate the standard error of a mean</td></tr>
+<tr data-method-row data-category="Descriptive statistics"><td><code>mc_se()</code></td><td>Calculate Monte Carlo standard error</td></tr>
+<tr data-method-row data-category="Descriptive statistics"><td><code>covariance_estimate()</code></td><td>Estimate covariance</td></tr>
+<tr data-method-row data-category="Descriptive statistics"><td><code>correlation_estimate()</code></td><td>Estimate correlation</td></tr>
+</tbody></table>
+</div>
+
+<div class="method-group">
+<h3>Confidence intervals</h3>
+<table class="method-table">
+<thead><tr><th scope="col">R function</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr data-method-row data-category="Confidence intervals"><td><code>mean_t_ci()</code></td><td>Confidence interval for a population mean</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>mean_z_ci()</code></td><td>Known-sigma confidence interval for a mean</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>mean_difference_ci()</code></td><td>Confidence interval for two independent means</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>paired_mean_ci()</code></td><td>Confidence interval for paired differences</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>median_ci()</code></td><td>Confidence interval for a population median</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>variance_ci()</code></td><td>Confidence interval for a population variance</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>sd_ci()</code></td><td>Confidence interval for a standard deviation</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>variance_ratio_ci()</code></td><td>Confidence interval for a variance ratio</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>proportion_ci()</code></td><td>Confidence interval for a proportion</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>proportion_difference_ci()</code></td><td>Confidence interval for a difference in proportions</td></tr>
+<tr data-method-row data-category="Confidence intervals"><td><code>correlation_ci()</code></td><td>Confidence interval for Pearson correlation</td></tr>
+</tbody></table>
+</div>
+
+<div class="method-group">
+<h3>Hypothesis tests</h3>
+<table class="method-table">
+<thead><tr><th scope="col">R function</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr data-method-row data-category="Hypothesis tests"><td><code>mean_test()</code></td><td>One-sample mean hypothesis test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>two_mean_test()</code></td><td>Two-sample mean hypothesis test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>paired_mean_test()</code></td><td>Paired mean hypothesis test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>variance_test()</code></td><td>Hypothesis test for a variance</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>variance_ratio_test()</code></td><td>Hypothesis test for a variance ratio</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>proportion_test()</code></td><td>One-sample proportion test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>two_proportion_test()</code></td><td>Two-sample proportion test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>correlation_test()</code></td><td>Test of population correlation</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>sign_test()</code></td><td>Nonparametric sign test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>wilcoxon_one_test()</code></td><td>One-sample Wilcoxon test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>wilcoxon_two_test()</code></td><td>Two-sample Wilcoxon test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>wilcoxon_paired_test()</code></td><td>Paired Wilcoxon test</td></tr>
+<tr data-method-row data-category="Hypothesis tests"><td><code>chisq_independence_test()</code></td><td>Chi-square test of independence</td></tr>
+</tbody></table>
+</div>
+
+<div class="method-group">
+<h3>Regression and ANOVA</h3>
+<table class="method-table">
+<thead><tr><th scope="col">R function</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr data-method-row data-category="Regression and ANOVA"><td><code>ols_fit()</code></td><td>Fit ordinary least squares regression</td></tr>
+<tr data-method-row data-category="Regression and ANOVA"><td><code>ols_coef_ci()</code></td><td>Regression coefficient confidence intervals</td></tr>
+<tr data-method-row data-category="Regression and ANOVA"><td><code>ols_predict_ci()</code></td><td>Regression prediction intervals</td></tr>
+<tr data-method-row data-category="Regression and ANOVA"><td><code>anova_oneway()</code></td><td>One-way analysis of variance</td></tr>
+<tr data-method-row data-category="Regression and ANOVA"><td><code>anova_tukey()</code></td><td>Tukey multiple comparisons</td></tr>
+</tbody></table>
+</div>
+
+<div class="method-group">
+<h3>Bootstrap methods</h3>
+<table class="method-table">
+<thead><tr><th scope="col">R function</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr data-method-row data-category="Bootstrap methods"><td><code>bootstrap_mean_ci()</code></td><td>Bootstrap confidence intervals for a mean</td></tr>
+</tbody></table>
+</div>
+
+<div class="method-group">
+<h3>Planning and utilities</h3>
+<table class="method-table">
+<thead><tr><th scope="col">R function</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr data-method-row data-category="Planning and utilities"><td><code>sample_size_mean()</code></td><td>Sample-size planning for a mean</td></tr>
+<tr data-method-row data-category="Planning and utilities"><td><code>mean_power()</code></td><td>Power calculations for a mean</td></tr>
+<tr data-method-row data-category="Planning and utilities"><td><code>ci_width()</code></td><td>Calculate confidence interval width</td></tr>
+<tr data-method-row data-category="Planning and utilities"><td><code>ci_contains()</code></td><td>Check whether an interval contains a value</td></tr>
+<tr data-method-row data-category="Planning and utilities"><td><code>compare_mean_ci()</code></td><td>Compare mean confidence interval methods</td></tr>
+</tbody></table>
+</div>
+
+## Data analysis workflow
+
+The seven additional exports provide an interface for discovering methods, checking data, running an analysis, reporting and evaluating alternative inclusion rules.
+
+| Function | Role |
+|---|---|
+| `bambagana_read()` | Read data with declared missing-value conventions |
+| `bambagana_check()` | Declare sampling design, variable roles and exclusions |
+| `bambagana_analyse()` | Run eligible methods on checked data |
+| `bambagana_sensitivity()` | Compare results under declared alternative inclusion rules |
+| `bambagana()` | Task-based statistical interface |
+| `bambagana_catalog()` | Search available statistical methods |
+| `bambagana_show()` | Present statistical results |
+
+For a given method, consult its R help page for the supported inputs, assumptions, and interpretation. Eligibility checks do not establish the validity of sampling assumptions. Comparisons of confidence intervals do not establish which method has the best coverage.
 
 ```{.r}
 library(bambaganaCI)
-treatment_1 <- subset(datasets::sleep, group == "1")
-treatment_2 <- subset(datasets::sleep, group == "2")
-hours_2 <- treatment_2$extra[match(treatment_1$ID, treatment_2$ID)]
-
-result <- bambagana("paired", hours_2, treatment_1$extra, conf = 0.95)
-as.data.frame(result)[c("estimate", "lower", "upper")]
+bambagana_catalog()
+bambagana_catalog("regression")
+?bambagana_check
 ```
-
-The paired t interval estimates the mean within-patient difference. Exact coverage assumes independent patients and normally distributed differences.
 
 ## Further documentation
 

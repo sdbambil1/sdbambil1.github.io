@@ -28,3 +28,6 @@ Per the user's correction, preserve the existing live site's exact core light/da
 
 ## Publication gate
 The previous workflow deployed a stale committed public directory. The revised workflow builds the current main-branch source, tests both candidates, and makes deployment conditional on the successful build job. The independent preview is placed at /astro/ with its own base-aware navigation and asset paths. Historical public files remain untouched in Git; they are not included in the new deployment. The previous main commit remains available for rollback. The latest reported Quarto issue was the visibility of inline links; the fix uses underlining rather than altering the established color palette.
+
+## Content and layout refinement
+The prior screenshot showed an unnecessarily empty desktop right column. Home remains strictly biography and contact, now organized into a two-column layout that stacks on mobile. The public bambaganaCI v0.3.8 catalog and NAMESPACE establish the exact 40-method inventory and seven other exports; the searchable directory imports those names and purposes into canonical website content, replacing the single-dataset emphasis. The ridgeShift overview presents its verified public-facing methodological scope, without revealing private source. Original fonts, colors, story sources, CVs and package repositories remain unchanged.

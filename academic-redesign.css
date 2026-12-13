@@ -1195,3 +1195,20 @@ html[data-academic-theme="dark"] pre.sourceCode code span{color:var(--ink)!impor
 main p a:not(.editorial-action):not(.quarto-grid-link),
 main li a:not(.quarto-grid-link), main figcaption a,
 main table a:not(.quarto-grid-link){text-decoration:underline!important;text-underline-offset:.15em}
+
+/* Purposeful page layout within the unchanged Menlo and blue/navy design. */
+.home-layout{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.home-layout>*{min-width:0}
+.home-contact{border-left:1px solid var(--rule);padding-left:1.5rem;overflow-wrap:anywhere}
+.home-contact h2{margin-top:0!important;margin-bottom:.85rem!important}
+.home-contact p{margin-bottom:.9rem!important}
+.method-filter:not([hidden]){display:grid;gap:.5rem;max-width:70ch;padding:1rem 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:1.5rem}
+.method-filter input{width:100%;min-width:0;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:.65rem;font:inherit}
+.method-filter input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.method-filter [role=status]{color:var(--muted);margin:0}
+.method-group{margin:1.5rem 0}
+.method-table{width:100%;table-layout:fixed}
+.method-table th:first-child,.method-table td:first-child{width:47%;overflow-wrap:anywhere}
+.method-table code{font-family:inherit!important;font-size:inherit!important;overflow-wrap:anywhere}
+.method-group[hidden],.method-table tr[hidden],.method-filter[hidden]{display:none!important}
+@media(max-width:760px){.home-layout{grid-template-columns:1fr;gap:1.5rem}.home-contact{border-left:0;border-top:1px solid var(--rule);padding:1rem 0 0}.method-table th:first-child,.method-table td:first-child{width:48%}}

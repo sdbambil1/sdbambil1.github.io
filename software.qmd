@@ -21,9 +21,9 @@ title-block-style: none
 
 bambaganaCI provides a readable R interface to 40 established statistical methods, including descriptive statistics, confidence intervals, hypothesis tests, measures of association, linear-model inference, analysis of variance, and model-based power calculations. It is designed for students, educators, and researchers who want to use classical statistical methods without obscuring their assumptions or limitations.
 
-The package introduces no new estimators. Methods are available through a task-based interface and directly as individual R functions.
+The package implements established statistical methods, not new estimators. The complete directory lists 40 statistical functions and seven interface and checked-data workflow functions.
 
-[Source and documentation](https://github.com/sdbambil1/bambaganaCI) · [Release v0.3.8](https://github.com/sdbambil1/bambaganaCI/releases/tag/v0.3.8) · [Installation and examples](bambaganaci.html)
+[Source and documentation](https://github.com/sdbambil1/bambaganaCI) · [Release v0.3.8](https://github.com/sdbambil1/bambaganaCI/releases/tag/v0.3.8) · [Complete method directory and installation](bambaganaci.html)
 
 ## ridgeShift {#ridge-package}
 
@@ -34,5 +34,16 @@ The package introduces no new estimators. Methods are available through a task-b
 ridgeShift provides methods for updating regularized regression models when labeled observations from the target population are limited. The package compares candidate predictors under different allocations of target observations to estimation and validation, with tools for predictive-risk assessment, selection uncertainty, allocation sensitivity, and reproducible evaluation.
 
 It supports Gaussian ridge and binary logistic ridge updating, with optional LASSO and Elastic Net estimation. Additional tools support restricted source-model information and sequential model maintenance.
+
+### Methodological scope
+
+| Area | Research software capabilities |
+|---|---|
+| Model updating | Gaussian and binary logistic ridge; optional fixed-alpha LASSO and Elastic Net |
+| Evaluation | Candidate comparison, validation-loss covariance and risk assessment |
+| Allocation | Target-data allocation, selection uncertainty and sensitivity |
+| Shift diagnostics | Predictor, dependence, prediction and subgroup diagnostics |
+| Model maintenance | Restricted source information, chronological updating and model lineage |
+| Reproducibility | Data validation, reporting and audit tools |
 
 The package is maintained in a private research repository. Public distribution and CRAN availability are not established.
